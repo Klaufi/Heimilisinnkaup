@@ -3,28 +3,78 @@ import { appendNodes, button, checkbox, checkedLabel, icon, input, label, node, 
 import { membersPanel, transferPanel } from "./data-admin.js";
 import { storesPanel } from "./store-admin.js";
 
-let iconNames;
-let nextIconListId = 0;
+let iconList;
+const ICON_PAGE_SIZE = 48;
 
-function mdiIconInput(value) {
-  const listId = `heimilisinnkaup-mdi-icons-${++nextIconListId}`;
-  const field = input(value, { pattern: "mdi:[a-z0-9\\-]+", maxlength: 100, list: listId });
-  const options = node("datalist", { id: listId });
+function mdiIconInput(card, value) {
+  const t = card.t;
+  const field = input(value, { pattern: "mdi:[a-z0-9\\-]+", maxlength: 100 });
   const preview = icon(value);
   const updatePreview = () => preview.setAttribute("icon", field.value);
   field.addEventListener("input", updatePreview);
-  field.addEventListener("focus", async () => {
-    iconNames ??= fetch("/static/mdi/iconList.json").then((response) => {
-      if (!response.ok) throw new Error("Icon list unavailable");
-      return response.json();
-    }).then((icons) => icons.map(({ name }) => `mdi:${name}`)).catch(() => {
-      iconNames = undefined;
-      return [];
+
+  const browse = button(t("browseIcons"), async () => {
+    const picker = card.openDialog(t("browseIcons"), { wide: true });
+    const search = input("", { type: "search", placeholder: "cart, basket, paper…" });
+    const grid = node("div", { className: "mdi-grid" });
+    const results = node("div", { className: "mdi-results" }, grid);
+    const status = node("span", { role: "status" }, t("loadingIcons"));
+    let matches = [];
+    let remaining = 0;
+    const more = button(t("moreIcons"), () => nextPage(), { style: "secondary" });
+    more.hidden = true;
+    picker.body.append(label(t("searchIcons"), search), results, status, more);
+    results.addEventListener("scroll", () => {
+      if (remaining < matches.length && results.scrollHeight - results.scrollTop - results.clientHeight < 120) {
+        nextPage();
+      }
     });
-    const names = await iconNames;
-    options.replaceChildren(...names.map((name) => node("option", { value: name })));
-  }, { once: true });
-  return { field, element: node("span", { className: "row" }, preview, field, options) };
+
+    function nextPage() {
+      const page = matches.slice(remaining, remaining + ICON_PAGE_SIZE);
+      grid.append(...page.map(({ id }) => button(id, () => {
+        field.value = id;
+        updatePreview();
+        picker.close();
+      }, { symbol: id, title: id, "aria-pressed": String(id === field.value) })));
+      remaining += page.length;
+      more.hidden = remaining >= matches.length;
+      if (!more.hidden) return;
+      if (picker.dialog.matches(":focus-within") && more === more.getRootNode().activeElement) {
+        grid.lastElementChild?.focus();
+      }
+    }
+
+    try {
+      iconList ??= fetch("/static/mdi/iconList.json").then((response) => {
+        if (!response.ok) throw new Error("Icon list unavailable");
+        return response.json();
+      }).then((icons) => icons.map(({ name, keywords = [] }) => ({
+        id: `mdi:${name}`, search: [`mdi:${name}`, ...keywords].join(" ").toLowerCase(),
+      }))).catch((error) => {
+        iconList = undefined;
+        throw error;
+      });
+      const icons = await iconList;
+      if (!picker.dialog.open) return;
+      const filter = () => {
+        const terms = search.value.trim().toLowerCase().split(/\s+/);
+        matches = icons.filter(({ search: text }) => terms.every((term) => text.includes(term)));
+        remaining = 0;
+        grid.replaceChildren();
+        results.scrollTop = 0;
+        status.textContent = matches.length ? "" : t("noIcons");
+        nextPage();
+      };
+      search.addEventListener("input", filter);
+      filter();
+    } catch {
+      status.textContent = t("iconsUnavailable");
+    }
+  }, { style: "secondary", symbol: "mdi:image-search-outline" });
+
+  return { field, element: node("div", { className: "stack" },
+    label(t("icon"), node("span", { className: "row" }, preview, field)), browse) };
 }
 
 const SECTIONS = {
@@ -128,8 +178,8 @@ function editCategory(card, item, refresh) {
   const t = card.t;
   const dialog = card.openDialog(item?.name ?? t("newCategory"));
   const name = input(item?.name, { required: true, maxlength: 160 });
-  const glyph = mdiIconInput(item?.icon ?? "mdi:shape-outline");
-  card.form(dialog, [label(t("name"), name), label(t("icon"), glyph.element)], async () => {
+  const glyph = mdiIconInput(card, item?.icon ?? "mdi:shape-outline");
+  card.form(dialog, [label(t("name"), name), glyph.element], async () => {
     await card.mutate("category_save", { ...(item && { id: item.id, revision: item.revision }), name: name.value, icon: glyph.field.value || "mdi:shape-outline" });
     refresh();
   });
@@ -158,12 +208,12 @@ function editProduct(card, item, categories, refresh) {
   }
   const name = input(item?.name, { required: true, maxlength: 160 });
   const category = select(categories.map(({ id, name }) => [id, name]), item?.category ?? categories[0].id, { required: true });
-  const glyph = mdiIconInput(item?.icon ?? "mdi:cart-outline");
+  const glyph = mdiIconInput(card, item?.icon ?? "mdi:cart-outline");
   const quantity = input(item?.default_quantity ?? 1, { type: "number", required: true, min: 1, max: 999, step: 1 });
   const unit = input(item?.unit, { maxlength: 40 });
   const preferred = card.labelledStores(item?.preferred_stores ?? []);
   card.form(dialog, [label(t("name"), name),
-    node("div", { className: "columns" }, label(t("category"), category), label(t("icon"), glyph.element)),
+    node("div", { className: "columns" }, label(t("category"), category), glyph.element),
     node("div", { className: "columns" }, label(t("defaultQuantity"), quantity), label(t("unit"), unit)),
     node("fieldset", {}, node("legend", {}, t("preferred")), preferred.element)], async () => {
     await card.mutate("product_save", {

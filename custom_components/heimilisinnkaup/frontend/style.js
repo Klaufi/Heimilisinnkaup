@@ -111,6 +111,16 @@ export const styles = `
   .dialog-error:empty { display: none; }
   .admin-menu { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 10rem),1fr)); gap: 6px; }
   .admin-menu .action { justify-content: flex-start; }
+  .dialog-content > button[hidden] { display: none; }
+  .mdi-results { max-height: min(54dvh, 420px); overflow-y: auto; overscroll-behavior: contain; padding: 2px; }
+  .mdi-grid { display: grid; gap: 4px; }
+  :host([data-theme]) .mdi-grid .action {
+    width: 100%; justify-content: flex-start; gap: 14px;
+    min-height: 48px; padding: 8px 12px; border-radius: 0;
+    border-block-end-color: var(--hi-line); text-align: start; overflow-wrap: anywhere;
+  }
+  .mdi-grid .action ha-icon { --mdc-icon-size: 24px; flex: none; }
+  .mdi-grid .action[aria-pressed="true"] { background: var(--hi-chip); }
   .catalog-name { display: flex; align-items: center; gap: 8px; }
   .catalog-icon {
     display: grid; place-items: center; width: 30px; height: 30px; flex: none;

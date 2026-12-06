@@ -298,18 +298,27 @@ test("holding a fixed product shows purchase history and forecast", async () => 
   await page.close();
 });
 
-test("category icon field suggests icons served by Home Assistant", async () => {
+test("category icon picker browses, searches and selects rendered icons", async () => {
   const page = await browser.newPage();
   await page.route("**/static/mdi/iconList.json", (route) =>
-    route.fulfill({ json: [{ name: "cart" }, { name: "toothbrush" }] }));
+    route.fulfill({ json: [...Array.from({ length: 48 }, (_, index) => ({ name: `cart-${index}` })), { name: "toothbrush", keywords: ["dental"] }] }));
   const panel = await fixture(page, { admin: true, panel: true });
   await panel.getByRole("button", { name: "Products and categories" }).click();
   await panel.locator(".catalog-icon ha-icon[icon='mdi:shape-outline']").first().waitFor({ state: "attached" });
   await panel.locator(".admin-row").filter({ hasText: "Towels" }).locator(".catalog-icon ha-icon[icon='mdi:cart-outline']").waitFor({ state: "attached" });
   await panel.getByRole("button", { name: "New category" }).click();
-  const field = panel.locator("input[list]");
-  await field.fill("mdi:cart");
-  await panel.locator('datalist option[value="mdi:toothbrush"]').waitFor({ state: "attached" });
-  assert.equal(await field.evaluate((input) => input.checkValidity()), true);
+  await panel.getByRole("button", { name: "Choose icon" }).click();
+  const picker = panel.getByRole("dialog", { name: "Choose icon" });
+  await picker.locator('ha-icon[icon="mdi:cart-0"]').waitFor({ state: "attached" });
+  assert.equal(await picker.getByRole("button", { name: "mdi:toothbrush" }).count(), 0);
+  await picker.locator(".mdi-results").evaluate((results) => { results.scrollTop = results.scrollHeight; });
+  await picker.locator('ha-icon[icon="mdi:toothbrush"]').waitFor({ state: "attached" });
+  await picker.getByRole("searchbox").fill("dental");
+  assert.equal(await picker.locator(".mdi-grid button").count(), 1);
+  await picker.getByRole("searchbox").clear();
+  assert.equal(await picker.locator(".mdi-grid button").count(), 48);
+  await picker.getByRole("searchbox").fill("dental");
+  await picker.getByRole("button", { name: "mdi:toothbrush" }).click();
+  assert.equal(await panel.locator("input[pattern]").inputValue(), "mdi:toothbrush");
   await page.close();
 });
