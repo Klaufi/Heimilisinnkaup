@@ -1,12 +1,21 @@
 {
   "domain": "heimilisinnkaup",
   "name": "Heimilisinnkaup",
-  "codeowners": [],
+  "codeowners": [
+    "@Klaufi"
+  ],
   "config_flow": true,
-  "dependencies": ["frontend", "panel_custom", "person", "websocket_api", "zone"],
-  "documentation": "https://www.home-assistant.io/docs/configuration/",
+  "dependencies": [
+    "frontend",
+    "panel_custom",
+    "person",
+    "websocket_api",
+    "zone"
+  ],
+  "documentation": "https://github.com/Klaufi/Heimilisinnkaup",
   "integration_type": "service",
   "iot_class": "local_push",
   "single_config_entry": true,
-  "version": "0.1.0"
+  "version": "0.1.0-beta.1",
+  "issue_tracker": "https://github.com/Klaufi/Heimilisinnkaup/issues"
 }

@@ -8,6 +8,7 @@ from time import monotonic
 from unicodedata import normalize
 from uuid import uuid4
 
+from .const import VERSION
 from .stores import (
     CATALOG_FILENAME,
     STORE_FIELDS,
@@ -99,6 +100,9 @@ class ZoneAdapter:
         development = component.parents[1] / "data_draft" / CATALOG_FILENAME
         if production.is_file():
             return load_catalog(production)
+        beta = component / "beta_catalog" / CATALOG_FILENAME
+        if "-beta." in VERSION and beta.is_file():
+            return load_catalog(beta, draft=True)
         if development.is_file():
             return load_catalog(development, draft=True)
         return self._catalog

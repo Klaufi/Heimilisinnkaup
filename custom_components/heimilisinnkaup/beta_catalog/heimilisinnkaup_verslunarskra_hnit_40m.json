@@ -1,0 +1,5257 @@
+{
+  "schema_version": 1,
+  "country": "IS",
+  "coordinate_source": {
+    "url": "https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/stadfangaskra",
+    "attribution": "Húsnæðis- og mannvirkjastofnun (HMS), Staðfangaskrá",
+    "sha256": "e85e604150c0f007ee697bdbde1a57f528c4d9d31d9168461068389b5d0ab8f0"
+  },
+  "stores": [
+    {
+      "id": "bonus_bjarkarholt",
+      "name": "Bónus Bjarkarholt",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Mosfellsbær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Bjarkarholt 7-9, 270 Mosfellsbær",
+      "latitude": 64.16525868,
+      "longitude": -21.69877326,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_fiskislod",
+      "name": "Bónus Fiskislóð",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Fiskislóð, 101 Reykjavík",
+      "latitude": 64.15360943,
+      "longitude": -21.95144192,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_gardatorg",
+      "name": "Bónus Garðatorg",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Garðatorg, 210 Garðabær",
+      "latitude": 64.08906593,
+      "longitude": -21.92037353,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_helluhraun",
+      "name": "Bónus Helluhraun",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Helluhraun, 220 Hafnarfjörður",
+      "latitude": 64.07755804,
+      "longitude": -21.94184729,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_holtagardar",
+      "name": "Bónus Holtagarðar",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Holtagarðar, 104 Reykjavík",
+      "latitude": 64.14223204,
+      "longitude": -21.84659127,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_hraunbaer",
+      "name": "Bónus Hraunbær",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Hraunbær, 110 Reykjavík",
+      "latitude": 64.11800395,
+      "longitude": -21.79565318,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_kauptun",
+      "name": "Bónus Kauptún",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Kauptún, 210 Garðabær",
+      "latitude": 64.0729896803971,
+      "longitude": -21.912133234033764,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_kjorgardur_laugavegur",
+      "name": "Bónus Kjörgarður/Laugavegur",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Kjörgarður/Laugavegur, 101 Reykjavík",
+      "latitude": 64.14458633,
+      "longitude": -21.92261157,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "23:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "23:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_kringlan",
+      "name": "Bónus Kringlan",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Kringlan, 103 Reykjavík",
+      "latitude": 64.12985926,
+      "longitude": -21.89487244,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_louholar",
+      "name": "Bónus Lóuhólar",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Lóuhólar, 111 Reykjavík",
+      "latitude": 64.10898317932595,
+      "longitude": -21.816329380673608,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_midhraun",
+      "name": "Bónus Miðhraun",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Miðhraun, 210 Garðabær",
+      "latitude": 64.07642607,
+      "longitude": -21.92607208,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_nordlingabraut",
+      "name": "Bónus Norðlingabraut",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Norðlingabraut, 110 Reykjavík",
+      "latitude": 64.10132693,
+      "longitude": -21.77721317,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_nybylavegur",
+      "name": "Bónus Nýbýlavegur",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Nýbýlavegur, 200 Kópavogur",
+      "latitude": 64.11427027,
+      "longitude": -21.89723879,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_skeifan",
+      "name": "Bónus Skeifan",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skeifan 11a, 108 Reykjavík",
+      "latitude": 64.13139855,
+      "longitude": -21.86863769,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_skipholt",
+      "name": "Bónus Skipholt",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skipholt, 105 Reykjavík",
+      "latitude": 64.14153283,
+      "longitude": -21.90752463,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "22:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_skutuvogur",
+      "name": "Bónus Skútuvogur",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skútuvogur, 104 Reykjavík",
+      "latitude": 64.13534439,
+      "longitude": -21.84616856,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_smaratorg",
+      "name": "Bónus Smáratorg",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Smáratorg, 201 Kópavogur",
+      "latitude": 64.1041093,
+      "longitude": -21.87818566,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "22:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "22:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_spongin",
+      "name": "Bónus Spöngin",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Spöngin, 112 Reykjavík",
+      "latitude": 64.15048594247871,
+      "longitude": -21.789561071468,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_tjarnarvellir",
+      "name": "Bónus Tjarnarvellir",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Tjarnarvellir, 221 Hafnarfjörður",
+      "latitude": 64.05242624,
+      "longitude": -21.9793489,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_ogurhvarf",
+      "name": "Bónus Ögurhvarf",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Ögurhvarf, 203 Kópavogur",
+      "latitude": 64.09637757,
+      "longitude": -21.80288705,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "costco_gardabaer",
+      "name": "Costco Garðabær",
+      "status": "user_confirmed_location",
+      "chain": "Costco",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Kauptún 3, 210 Garðabær",
+      "latitude": 64.07381363358488,
+      "longitude": -21.911097460820187,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:30",
+          "to": "20:30"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "18:00"
+        }
+      },
+      "source_url": "https://www.costco.is/contact"
+    },
+    {
+      "id": "hagkaup_eidistorg",
+      "name": "Hagkaup Eiðistorg",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Seltjarnarnes",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Eiðistorg, Seltjarnarnes",
+      "latitude": 64.15033239,
+      "longitude": -21.98424887,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "hagkaup_gardabaer",
+      "name": "Hagkaup Garðabær",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Garðabær",
+      "latitude": 64.09013099,
+      "longitude": -21.92625312,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "hagkaup_kringlan",
+      "name": "Hagkaup Kringlan",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Kringlan, Reykjavík",
+      "latitude": 64.12985926,
+      "longitude": -21.89487244,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "18:30"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "18:30"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "18:30"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "18:30"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "18:30"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "hagkaup_skeifan",
+      "name": "Hagkaup Skeifan",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skeifan, Reykjavík",
+      "latitude": 64.12947241,
+      "longitude": -21.86932124,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "hagkaup_smaralind",
+      "name": "Hagkaup Smáralind",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Smáralind, Kópavogur",
+      "latitude": 64.10105378,
+      "longitude": -21.88326709,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "hagkaup_spongin",
+      "name": "Hagkaup Spöngin",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Spöngin, Reykjavík",
+      "latitude": 64.15067817,
+      "longitude": -21.78744578,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimar"
+    },
+    {
+      "id": "krambudin_eggertsgata",
+      "name": "Krambúðin Eggertsgata",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Eggertsgata 24, 102 Reykjavík",
+      "latitude": 64.13528789,
+      "longitude": -21.95069514,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "07:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "07:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "07:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "07:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/eggertsgata/"
+    },
+    {
+      "id": "krambudin_langahlid",
+      "name": "Krambúðin Langahlíð",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Mávahlíð 26, 105 Reykjavík",
+      "latitude": 64.13341382,
+      "longitude": -21.91112982,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://www.krambudin.is/longuhlid/"
+    },
+    {
+      "id": "krambudin_menntavegur",
+      "name": "Krambúðin Menntavegur",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Menntavegur 1, 102 Reykjavík",
+      "latitude": 64.12390012,
+      "longitude": -21.92683485,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "22:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "22:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "22:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "22:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "22:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "18:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/menntavegi/"
+    },
+    {
+      "id": "kronan_akrabraut",
+      "name": "Krónan Akrabraut",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Garðabær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Akrabraut 1",
+      "latitude": 64.09818287,
+      "longitude": -21.90867031,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_austurver",
+      "name": "Krónan Austurver",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Háaleitisbraut",
+      "latitude": 64.12816294,
+      "longitude": -21.88739703,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_borgartun",
+      "name": "Krónan Borgartún",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Borgartún 26",
+      "latitude": 64.14571297,
+      "longitude": -21.89829977,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_bildshofdi",
+      "name": "Krónan Bíldshöfði",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Bíldshöfða 20",
+      "latitude": 64.1251776,
+      "longitude": -21.81464694,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_flatahraun",
+      "name": "Krónan Flatahraun",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Flatahraun 13",
+      "latitude": 64.07656115,
+      "longitude": -21.94229511,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_grafarholt",
+      "name": "Krónan Grafarholt",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Þjóðhildarstígur 2",
+      "latitude": 64.13009978,
+      "longitude": -21.7614821,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_grandi",
+      "name": "Krónan Grandi",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Fiskislóð 15-21",
+      "latitude": 64.15537179,
+      "longitude": -21.94985752,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_hallveigarstigur",
+      "name": "Krónan Hallveigarstígur",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Hallveigarstígur 1",
+      "latitude": 64.14558558,
+      "longitude": -21.93383345,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_hamraborg",
+      "name": "Krónan Hamraborg",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Hamraborg 18",
+      "latitude": 64.1122944,
+      "longitude": -21.90352213,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_hvaleyrarbraut",
+      "name": "Krónan Hvaleyrarbraut",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Hvaleyrarbraut 3",
+      "latitude": 64.06202902,
+      "longitude": -21.96447706,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_jafnasel",
+      "name": "Krónan Jafnasel",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Jafnasel 2",
+      "latitude": 64.09728947,
+      "longitude": -21.82658621,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_lindir",
+      "name": "Krónan Lindir",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skógarlind 2-4",
+      "latitude": 64.10182732,
+      "longitude": -21.87283552,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_moso",
+      "name": "Krónan Mosó",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Mosfellsbær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Bjarkarholt 3-5",
+      "latitude": 64.16579459,
+      "longitude": -21.69681322,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_nordurhella",
+      "name": "Krónan Norðurhella",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Norðurhella 1",
+      "latitude": 64.04634639,
+      "longitude": -21.9837891,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_skeifan",
+      "name": "Krónan Skeifan",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Skeifan 19",
+      "latitude": 64.13007238,
+      "longitude": -21.87302145,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_vallakor",
+      "name": "Krónan Vallakór",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Vallakór 4",
+      "latitude": 64.08437586,
+      "longitude": -21.8216342,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kronan_arbaer",
+      "name": "Krónan Árbær",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Rofabær 39",
+      "latitude": 64.1155526,
+      "longitude": -21.79008495,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_engihjalli",
+      "name": "Nettó Engihjalli",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Engihjalli 8, 200 Kópavogur",
+      "latitude": 64.10981036,
+      "longitude": -21.85877611,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_glaesibaer",
+      "name": "Nettó Glæsibær",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Álfheimar 74, 104 Reykjavík",
+      "latitude": 64.13368558,
+      "longitude": -21.86832043,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_grandi",
+      "name": "Nettó Grandi",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Fiskislóð 3, 101 Reykjavík",
+      "latitude": 64.15456336,
+      "longitude": -21.95201485,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_hafnarfjordur",
+      "name": "Nettó Hafnarfjörður",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Miðvangur 41, 220 Hafnarfjörður",
+      "latitude": 64.07854349,
+      "longitude": -21.95733886,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_lagmuli",
+      "name": "Nettó Lágmúli",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Lágmúli 7, 108 Reykjavík",
+      "latitude": 64.13840833,
+      "longitude": -21.89043952,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_mjodd",
+      "name": "Nettó Mjódd",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Þönglabakki 1, 109 Reykjavík",
+      "latitude": 64.10871115,
+      "longitude": -21.84258223,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_mosfellsbaer",
+      "name": "Nettó Mosfellsbær",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Mosfellsbær",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Sunnukriki, 270 Mosfellsbær",
+      "latitude": 64.16357048,
+      "longitude": -21.69129652,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_salavegur",
+      "name": "Nettó Salavegur",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Salavegur 2, 201 Kópavogur",
+      "latitude": 64.09385335,
+      "longitude": -21.85882909,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_selhella",
+      "name": "Nettó Selhella",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Selhella 1, 221 Hafnarfjörður",
+      "latitude": 64.05040347,
+      "longitude": -21.98987071,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_seljabraut",
+      "name": "Nettó Seljabraut",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Seljabraut 54, 109 Reykjavík",
+      "latitude": 64.09949601,
+      "longitude": -21.83128734,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "spar_baronsstigur",
+      "name": "Spar Barónsstígur",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Barónsstígur 4, 101 Reykjavík",
+      "latitude": 64.14467939,
+      "longitude": -21.91844687,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/baronsstigur/"
+    },
+    {
+      "id": "spar_budakor",
+      "name": "Spar Búðakór",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Búðakór 1, 203 Kópavogur",
+      "latitude": 64.08748974,
+      "longitude": -21.83314702,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/budakor/"
+    },
+    {
+      "id": "spar_hofgerdi",
+      "name": "Spar Hófgerði",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Kópavogur",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Hófgerði 30, 200 Kópavogur",
+      "latitude": 64.11183615,
+      "longitude": -21.9183022,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/hofgerdi/"
+    },
+    {
+      "id": "spar_laugalaekur",
+      "name": "Spar Laugalækur",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Reykjavík",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Laugalækur 2",
+      "latitude": 64.14822968,
+      "longitude": -21.88334499,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/laugalaekur/"
+    },
+    {
+      "id": "spar_stadarberg",
+      "name": "Spar Staðarberg",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Hafnarfjörður",
+      "region": "Höfuðborgarsvæðið",
+      "address": "Staðarberg 2-4, 221 Hafnarfjörður",
+      "latitude": 64.06662389,
+      "longitude": -21.93607354,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/stadarberg/"
+    },
+    {
+      "id": "bonus_smidjuvellir",
+      "name": "Bónus Smiðjuvellir",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Akranes",
+      "region": "Akranes",
+      "address": "Smiðjuvellir, 300 Akranes",
+      "latitude": 64.32719939,
+      "longitude": -22.0550487,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kronan_akranes",
+      "name": "Krónan Akranes",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Akranes",
+      "region": "Akranes",
+      "address": "Dalbraut 1",
+      "latitude": 64.32154774,
+      "longitude": -22.0697487,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "bonus_langholt",
+      "name": "Bónus Langholt",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Langholt, 603 Akureyri",
+      "latitude": 65.6920948,
+      "longitude": -18.10933623,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_naustahverfi",
+      "name": "Bónus Naustahverfi",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Naustahverfi, 600 Akureyri",
+      "latitude": 65.66940511,
+      "longitude": -18.1104349,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_nordurtorg",
+      "name": "Bónus Norðurtorg",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Norðurtorg, 603 Akureyri",
+      "latitude": 65.69847598385954,
+      "longitude": -18.13963750922536,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "hagkaup_akureyri",
+      "name": "Hagkaup Akureyri",
+      "status": "address_matched",
+      "chain": "Hagkaup",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Furuvellir 17, Akureyri",
+      "latitude": 65.69043112,
+      "longitude": -18.08925069,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.hagkaup.is/opnunartimi-akureyri"
+    },
+    {
+      "id": "kjorbudin_akureyri",
+      "name": "Kjörbúðin Akureyri",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Mýrarvegur, 600 Akureyri",
+      "latitude": 65.67920299,
+      "longitude": -18.10914729,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/akureyri/"
+    },
+    {
+      "id": "krambudin_akureyri",
+      "name": "Krambúðin Akureyri",
+      "status": "user_confirmed_location",
+      "chain": "Krambúðin",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Borgarbraut 1, 603 Akureyri",
+      "latitude": 65.68684823796151,
+      "longitude": -18.128409208669833,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://www.krambudin.is/akureyri/"
+    },
+    {
+      "id": "kronan_akureyri",
+      "name": "Krónan Akureyri",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Tryggvabraut 8",
+      "latitude": 65.6890883,
+      "longitude": -18.09919887,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_glerartorg",
+      "name": "Nettó Glerártorg",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Glerártorg, 600 Akureyri",
+      "latitude": 65.68769323,
+      "longitude": -18.10296821,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_hrisalundur",
+      "name": "Nettó Hrísalundur",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Akureyri",
+      "region": "Akureyri",
+      "address": "Hrísalundur 5, 600 Akureyri",
+      "latitude": 65.67756941,
+      "longitude": -18.11889133,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "krambudin_laugarvatn",
+      "name": "Krambúðin Laugarvatn",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Bláskógabyggð",
+      "region": "Bláskógabyggð",
+      "address": "Dalbraut 8, 840 Laugarvatn",
+      "latitude": 64.21699069,
+      "longitude": -20.73385315,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "18:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/laugarvatn/"
+    },
+    {
+      "id": "bonus_digranesgata",
+      "name": "Bónus Digranesgata",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Borgarbyggð",
+      "region": "Borgarbyggð",
+      "address": "Digranesgata, 310 Borgarnes",
+      "latitude": 64.54121728,
+      "longitude": -21.90931013,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "netto_borgarnes",
+      "name": "Nettó Borgarnes",
+      "status": "user_confirmed_location",
+      "chain": "Nettó",
+      "municipality": "Borgarbyggð",
+      "region": "Borgarbyggð",
+      "address": "Borgarbraut 58-60, 310 Borgarnes",
+      "latitude": 64.54314228394371,
+      "longitude": -21.91157831696436,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "krambudin_budardalur",
+      "name": "Krambúðin Búðardalur",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Dalabyggð",
+      "region": "Dalabyggð",
+      "address": "Vesturbraut 10, 370 Búðardalur",
+      "latitude": 65.10808944,
+      "longitude": -21.76274775,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/budardal/"
+    },
+    {
+      "id": "kjorbudin_dalvik",
+      "name": "Kjörbúðin Dalvík",
+      "status": "user_confirmed_location",
+      "chain": "Kjörbúðin",
+      "municipality": "Dalvíkurbyggð",
+      "region": "Dalvíkurbyggð",
+      "address": "Hafnartorg, 620 Dalvík",
+      "latitude": 65.97288545913906,
+      "longitude": -18.531394825791846,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/dalvik/"
+    },
+    {
+      "id": "kjorbudin_siglufjordur",
+      "name": "Kjörbúðin Siglufjörður",
+      "status": "user_confirmed_location",
+      "chain": "Kjörbúðin",
+      "municipality": "Fjallabyggð",
+      "region": "Fjallabyggð",
+      "address": "Suðurgata 2-4, 580 Siglufjörður",
+      "latitude": 66.15067603024058,
+      "longitude": -18.910405201327535,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/siglufirdi/"
+    },
+    {
+      "id": "kjorbudin_olafsfjordur",
+      "name": "Kjörbúðin Ólafsfjörður",
+      "status": "user_confirmed_location",
+      "chain": "Kjörbúðin",
+      "municipality": "Fjallabyggð",
+      "region": "Fjallabyggð",
+      "address": "Aðalgata 2-4, 625 Ólafsfjörður",
+      "latitude": 66.07371657369838,
+      "longitude": -18.644873492269287,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/olafsfirdi/"
+    },
+    {
+      "id": "kjorbudin_eskifjordur",
+      "name": "Kjörbúðin Eskifjörður",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Fjarðabyggð",
+      "region": "Fjarðabyggð",
+      "address": "Strandgata 50, Eskifjörður",
+      "latitude": 65.07084848,
+      "longitude": -14.01378647,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/eskifirdi/"
+    },
+    {
+      "id": "kjorbudin_faskrudsfjordur",
+      "name": "Kjörbúðin Fáskrúðsfjörður",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Fjarðabyggð",
+      "region": "Fjarðabyggð",
+      "address": "Skólavegur 59, 750 Fáskrúðsfjörður",
+      "latitude": 64.92990649,
+      "longitude": -14.01115735,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/faskrudsfirdi/"
+    },
+    {
+      "id": "kronan_reydarfjordur",
+      "name": "Krónan Reyðarfjörður",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Fjarðabyggð",
+      "region": "Fjarðabyggð",
+      "address": "Hafnargata 2",
+      "latitude": 65.03222925,
+      "longitude": -14.21922372,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "11:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "11:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "spar_hafnarbraut",
+      "name": "Spar Hafnarbraut",
+      "status": "address_matched",
+      "chain": "Spar",
+      "municipality": "Fjarðabyggð",
+      "region": "Fjarðabyggð",
+      "address": "Hafnarbraut 13, 740 Neskaupstaður",
+      "latitude": 65.14738006,
+      "longitude": -13.69283903,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://sparisland.is/verslanir/hafnarbraut/"
+    },
+    {
+      "id": "kjorbudin_grundarfjordur",
+      "name": "Kjörbúðin Grundarfjörður",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Grundarfjörður",
+      "region": "Grundarfjörður",
+      "address": "Grundagata 38, 350 Grundarfjörður",
+      "latitude": 64.92535826,
+      "longitude": -23.26006713,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/grundarfirdi/"
+    },
+    {
+      "id": "kronan_hofn",
+      "name": "Krónan Höfn",
+      "status": "user_confirmed_location",
+      "chain": "Krónan",
+      "municipality": "Hornafjörður",
+      "region": "Hornafjörður",
+      "address": "Hafnarbraut 60A",
+      "latitude": 64.26353085380111,
+      "longitude": -15.200197930331306,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_hofn",
+      "name": "Nettó Höfn",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Hornafjörður",
+      "region": "Hornafjörður",
+      "address": "Miðbær, Litlabrú, Höfn",
+      "latitude": 64.2525032,
+      "longitude": -15.21270208,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "krambudin_fludir",
+      "name": "Krambúðin Flúðir",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Hrunamannahreppur",
+      "region": "Hrunamannahreppur",
+      "address": "Grund, 845 Flúðir",
+      "latitude": 64.13104145,
+      "longitude": -20.32097687,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/fludir/"
+    },
+    {
+      "id": "bonus_sunnumork",
+      "name": "Bónus Sunnumörk",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Hveragerði",
+      "region": "Hveragerði",
+      "address": "Sunnumörk, 810 Hveragerði",
+      "latitude": 63.99542946,
+      "longitude": -21.18957527,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kjorbudin_blonduos",
+      "name": "Kjörbúðin Blönduós",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Húnabyggð",
+      "region": "Húnabyggð",
+      "address": "Húnabraut 4, 540 Blönduós",
+      "latitude": 65.65986433,
+      "longitude": -20.28456767,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/blondos/"
+    },
+    {
+      "id": "kjorbudin_thorshofn",
+      "name": "Kjörbúðin Þórshöfn",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Langanesbyggð",
+      "region": "Langanesbyggð",
+      "address": "Langanesvegur 2, 680 Þórshöfn",
+      "latitude": 66.19858397,
+      "longitude": -15.3364483,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/thorshofn/"
+    },
+    {
+      "id": "bonus_midvangur",
+      "name": "Bónus Miðvangur",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Múlaþing",
+      "region": "Múlaþing",
+      "address": "Miðvangur, 700 Egilsstaðir",
+      "latitude": 65.26342409,
+      "longitude": -14.4050391,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kjorbudin_djupivogur",
+      "name": "Kjörbúðin Djúpivogur",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Múlaþing",
+      "region": "Múlaþing",
+      "address": "Búlandi 1, 765 Djúpivogur",
+      "latitude": 64.65600347,
+      "longitude": -14.28581928,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/djupavog/"
+    },
+    {
+      "id": "kjorbudin_seydisfjordur",
+      "name": "Kjörbúðin Seyðisfjörður",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Múlaþing",
+      "region": "Múlaþing",
+      "address": "Vesturvegur 1, 710 Seyðisfjörður",
+      "latitude": 65.2598077,
+      "longitude": -14.00885019,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/seydisfirdi/"
+    },
+    {
+      "id": "netto_egilsstadir",
+      "name": "Nettó Egilsstaðir",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Múlaþing",
+      "region": "Múlaþing",
+      "address": "Kaupvangur 6, 700 Egilsstaðir",
+      "latitude": 65.26038172,
+      "longitude": -14.40650414,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "kronan_vik",
+      "name": "Krónan Vík",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Mýrdalshreppur",
+      "region": "Mýrdalshreppur",
+      "address": "Austurvegur 20",
+      "latitude": 63.41730321,
+      "longitude": -18.99917939,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_husavik",
+      "name": "Nettó Húsavík",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Norðurþing",
+      "region": "Norðurþing",
+      "address": "Garðarsbraut 64, 640 Húsavík",
+      "latitude": 66.03895919,
+      "longitude": -17.34322572,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "kronan_hvolsvollur",
+      "name": "Krónan Hvolsvöllur",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Rangárþing eystra",
+      "region": "Rangárþing eystra",
+      "address": "Austurvegur 4",
+      "latitude": 63.7498905,
+      "longitude": -20.23243685,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "kjorbudin_hella",
+      "name": "Kjörbúðin Hella",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Rangárþing ytra",
+      "region": "Rangárþing ytra",
+      "address": "Suðurlandsvegur 1, 850 Hella",
+      "latitude": 63.8347601,
+      "longitude": -20.40094929,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/hella/"
+    },
+    {
+      "id": "bonus_fitjar",
+      "name": "Bónus Fitjar",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Fitjar, 260 Reykjanesbær",
+      "latitude": 63.972875187751384,
+      "longitude": -22.54352489009696,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "bonus_tungata",
+      "name": "Bónus Túngata",
+      "status": "user_confirmed_location",
+      "chain": "Bónus",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Túngata, 230 Reykjanesbær",
+      "latitude": 64.00342450424765,
+      "longitude": -22.55680534445238,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kjorbudin_keflavik",
+      "name": "Kjörbúðin Keflavík",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Hafnargata 51, 230 Reykjanesbær",
+      "latitude": 64.00122392,
+      "longitude": -22.55091783,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/keflavik/"
+    },
+    {
+      "id": "krambudin_njardvik",
+      "name": "Krambúðin Njarðvík",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Tjarnabraut 24, 260 Reykjanesbær",
+      "latitude": 63.97464972,
+      "longitude": -22.50698786,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://www.krambudin.is/njardvik/"
+    },
+    {
+      "id": "kronan_fitjabraut",
+      "name": "Krónan Fitjabraut",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Fitjabraut 5",
+      "latitude": 63.98135315,
+      "longitude": -22.5440997,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_adaltorg",
+      "name": "Nettó Aðaltorg",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Aðalgata 64, 230 Keflavík",
+      "latitude": 63.99883018,
+      "longitude": -22.5883729,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "tue": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "wed": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "thu": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "fri": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sat": {
+          "from": "00:00",
+          "to": "24:00"
+        },
+        "sun": {
+          "from": "00:00",
+          "to": "24:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_krossmoi",
+      "name": "Nettó Krossmói",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Reykjanesbær",
+      "region": "Reykjanesbær",
+      "address": "Krossmói 4, 260 Njarðvík",
+      "latitude": 63.99323926,
+      "longitude": -22.55046817,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "kjorbudin_skagastrond",
+      "name": "Kjörbúðin Skagaströnd",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Skagaströnd",
+      "region": "Skagaströnd",
+      "address": "Bogabraut 1, 545 Skagaströnd",
+      "latitude": 65.8245839,
+      "longitude": -20.305903,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/skagastrond/"
+    },
+    {
+      "id": "krambudin_holmavik",
+      "name": "Krambúðin Hólmavík",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Strandabyggð",
+      "region": "Strandabyggð",
+      "address": "Höfðatún 4, 510 Hólmavík",
+      "latitude": 65.70079099,
+      "longitude": -21.68563387,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "18:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/holmavik/"
+    },
+    {
+      "id": "bonus_borgarbraut",
+      "name": "Bónus Borgarbraut",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Stykkishólmur",
+      "region": "Stykkishólmur",
+      "address": "Borgarbraut, 340 Stykkishólmur",
+      "latitude": 65.07390899,
+      "longitude": -22.72906903,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kjorbudin_gardur",
+      "name": "Kjörbúðin Garður",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Suðurnesjabær",
+      "region": "Suðurnesjabær",
+      "address": "Sunnubraut 4, 250 Garður",
+      "latitude": 64.07038259,
+      "longitude": -22.65027515,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/gardi/"
+    },
+    {
+      "id": "kjorbudin_sandgerdi",
+      "name": "Kjörbúðin Sandgerði",
+      "status": "address_matched",
+      "chain": "Kjörbúðin",
+      "municipality": "Suðurnesjabær",
+      "region": "Suðurnesjabær",
+      "address": "Miðnestorg 1, 245 Sandgerði",
+      "latitude": 64.03935681,
+      "longitude": -22.70626591,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "17:00"
+        },
+        "sun": {
+          "from": "12:00",
+          "to": "17:00"
+        }
+      },
+      "source_url": "https://kjorbudin.is/sandgerdi/"
+    },
+    {
+      "id": "bonus_midstraeti",
+      "name": "Bónus Miðstræti",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Vestmannaeyjar",
+      "region": "Vestmannaeyjar",
+      "address": "Miðstræti 20, 900 Vestmannaeyjar",
+      "latitude": 63.4418847,
+      "longitude": -20.27139787,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "kronan_vestmannaeyjar",
+      "name": "Krónan Vestmannaeyjar",
+      "status": "address_matched",
+      "chain": "Krónan",
+      "municipality": "Vestmannaeyjar",
+      "region": "Vestmannaeyjar",
+      "address": "Strandvegur 48",
+      "latitude": 63.44244071,
+      "longitude": -20.27138337,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "bonus_larsenstraeti",
+      "name": "Bónus Larsenstræti",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Árborg",
+      "region": "Árborg",
+      "address": "Larsenstræti, 800 Selfoss",
+      "latitude": 63.93829225,
+      "longitude": -20.97372827,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "krambudin_selfoss",
+      "name": "Krambúðin Selfoss",
+      "status": "address_matched",
+      "chain": "Krambúðin",
+      "municipality": "Árborg",
+      "region": "Árborg",
+      "address": "Tryggvagata 40, 800 Selfoss",
+      "latitude": 63.9323352,
+      "longitude": -20.9999753,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:30"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "23:30"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "23:30"
+        }
+      },
+      "source_url": "https://www.krambudin.is/selfossi/"
+    },
+    {
+      "id": "kronan_selfoss",
+      "name": "Krónan Selfoss",
+      "status": "user_confirmed_location",
+      "chain": "Krónan",
+      "municipality": "Árborg",
+      "region": "Árborg",
+      "address": "Austurvegur 3",
+      "latitude": 63.937835028255215,
+      "longitude": -21.001808177699964,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "netto_austurvegur",
+      "name": "Nettó Austurvegur",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Árborg",
+      "region": "Árborg",
+      "address": "Austurvegur 42, 800 Selfoss",
+      "latitude": 63.93679183,
+      "longitude": -20.9898924,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sat": {
+          "from": "09:00",
+          "to": "21:00"
+        },
+        "sun": {
+          "from": "09:00",
+          "to": "21:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "netto_eyravegur",
+      "name": "Nettó Eyravegur",
+      "status": "address_matched",
+      "chain": "Nettó",
+      "municipality": "Árborg",
+      "region": "Árborg",
+      "address": "Eyravegur 42, 800 Selfoss",
+      "latitude": 63.93286523,
+      "longitude": -21.01598369,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "tue": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "wed": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "thu": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "fri": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sat": {
+          "from": "07:30",
+          "to": "23:59"
+        },
+        "sun": {
+          "from": "07:30",
+          "to": "23:59"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "bonus_skeidi",
+      "name": "Bónus Skeiði",
+      "status": "address_matched",
+      "chain": "Bónus",
+      "municipality": "Ísafjarðarbær",
+      "region": "Ísafjarðarbær",
+      "address": "Skeiði, 400 Ísafjörður",
+      "latitude": 66.0604011,
+      "longitude": -23.174168,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://bonus.is/finna-verslun/"
+    },
+    {
+      "id": "netto_isafjordur",
+      "name": "Nettó Ísafjörður",
+      "status": "user_confirmed_location",
+      "chain": "Nettó",
+      "municipality": "Ísafjarðarbær",
+      "region": "Ísafjarðarbær",
+      "address": "Hafnarstræti 9-13, 400 Ísafjörður",
+      "latitude": 66.07353454045081,
+      "longitude": -23.120885384573363,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "tue": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "wed": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "thu": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "fri": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sat": {
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "sun": {
+          "from": "08:00",
+          "to": "20:00"
+        }
+      },
+      "source_url": "https://www.netto.is/verslanir-og-opnunartimar"
+    },
+    {
+      "id": "kronan_thorlakshofn",
+      "name": "Krónan Þorlákshöfn",
+      "status": "user_confirmed_location",
+      "chain": "Krónan",
+      "municipality": "Ölfus",
+      "region": "Ölfus",
+      "address": "Selvogsbraut 12",
+      "latitude": 63.857528646034616,
+      "longitude": -21.38188157836007,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "tue": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "wed": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "thu": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "fri": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "19:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "19:00"
+        }
+      },
+      "source_url": "https://www.kronan.is/verslanir"
+    },
+    {
+      "id": "krambudin_reykjahlid",
+      "name": "Krambúðin Reykjahlíð",
+      "status": "user_confirmed_location",
+      "chain": "Krambúðin",
+      "municipality": "Þingeyjarsveit",
+      "region": "Þingeyjarsveit",
+      "address": "Reykjahlíð, 660 Mývatn",
+      "latitude": 65.64170641779002,
+      "longitude": -16.910621983168042,
+      "suggested_radius_m": 40,
+      "weekly_hours": {
+        "mon": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "tue": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "wed": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "thu": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "fri": {
+          "from": "09:00",
+          "to": "18:00"
+        },
+        "sat": {
+          "from": "10:00",
+          "to": "18:00"
+        },
+        "sun": {
+          "from": "10:00",
+          "to": "18:00"
+        }
+      },
+      "source_url": "https://www.krambudin.is/reykjahlid/"
+    }
+  ]
+}
