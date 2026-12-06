@@ -215,7 +215,7 @@ function appearancePanel(card, panel) {
   const t = card.t;
   const settings = card.snapshot.settings ?? {};
   const language = select([["ha", t("systemLanguage")], ["is", "Íslenska"], ["en", "English"]], settings.language ?? "ha");
-  const theme = select([["bubble", t("bubble")], ["ha", t("standard")]], settings.theme ?? "bubble");
+  const theme = select([["bubble", t("bubble")], ["mushroom", t("mushroom")], ["ha", t("standard")]], settings.theme ?? "bubble");
   const booleans = [
     ["show_history", "showHistory"], ["show_categories", "showCategories"],
     ["show_shopping_status", "showShoppingStatus"], ["allow_custom_items", "allowCustomItems"],

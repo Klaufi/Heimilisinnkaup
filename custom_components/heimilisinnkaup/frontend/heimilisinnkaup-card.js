@@ -292,9 +292,10 @@ export class HouseholdShoppingCard extends HTMLElement {
 
   render() {
     if (!this.isConnected) return;
+    this.dataset.theme = this.settings.theme || "bubble";
     const t = this.t;
     const focused = this.shadowRoot.activeElement?.getAttribute("data-focus");
-    const card = node("ha-card", { "data-theme": this.settings.theme ?? "bubble" });
+    const card = node("ha-card", { "data-theme": this.dataset.theme });
     for (const [key, color] of Object.entries(this.settings.colors ?? {})) {
       if (["needed", "purchased", "shopping"].includes(key) && /^#[\da-f]{6}$/i.test(color)) {
         card.style.setProperty(`--hi-${key}`, color);
@@ -638,7 +639,7 @@ class HouseholdShoppingEditor extends HTMLElement {
       drop.addEventListener("change", () => set(key, drop.value));
       form.append(label(t(TEXT_KEYS[index]), drop));
     });
-    const theme = select([["", t("inherit")], ["bubble", t("bubble")], ["ha", t("standard")]], this.config.theme ?? "");
+    const theme = select([["", t("inherit")], ["bubble", t("bubble")], ["mushroom", t("mushroom")], ["ha", t("standard")]], this.config.theme ?? "");
     theme.addEventListener("change", () => set("theme", theme.value));
     form.append(label(t("theme"), theme));
     this.shadowRoot.replaceChildren(node("style", {}, styles), form);
@@ -654,6 +655,7 @@ if (!window.customCards.some(({ type }) => type === CARD)) {
 
 class HouseholdShoppingAdmin extends HouseholdShoppingCard {
   render() {
+    this.dataset.theme = this.settings.theme || "bubble";
     if (!this.isConnected) return;
     if (!this.snapshot) {
       this.adminView = null;

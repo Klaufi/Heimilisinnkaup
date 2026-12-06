@@ -55,7 +55,7 @@ def validate_settings(settings):
         raise ValueError("Invalid hint_fraction")
     if settings["language"] not in ("is", "en", "ha"):
         raise ValueError("Invalid language")
-    if settings["theme"] not in ("bubble", "ha"):
+    if settings["theme"] not in ("bubble", "mushroom", "ha"):
         raise ValueError("Invalid theme")
     local_dashboard_path(settings["dashboard_path"])
     colors = settings["colors"]

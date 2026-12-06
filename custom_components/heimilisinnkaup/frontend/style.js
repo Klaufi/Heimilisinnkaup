@@ -154,4 +154,36 @@ export const styles = `
     .schedule th, .schedule td { padding-inline: 1px; }
     .schedule .field input { padding-inline: 3px; }
   }
+  :host([data-theme="bubble"]) {
+    --hi-radius: 28px;
+    --hi-chip: color-mix(in srgb, var(--hi-shopping) 9%, var(--hi-surface));
+  }
+  :host([data-theme="bubble"]) :is(.action, .link, .tabs, .tabs button) {
+    border-radius: 999px;
+  }
+  :host([data-theme="bubble"]) :is(.brand-icon, .product-icon) {
+    border-radius: 50%;
+  }
+  :host([data-theme="bubble"]) :is(.item, .session) {
+    background: var(--hi-chip);
+    border-color: transparent;
+  }
+  :host([data-theme="mushroom"]) {
+    --hi-radius: 14px;
+  }
+  :host([data-theme="mushroom"]) :is(.item, .session, .preview-card) {
+    background: var(--hi-surface);
+    border: 1px solid var(--hi-line);
+  }
+  :host([data-theme="mushroom"]) :is(.brand-icon, .product-icon) {
+    border-radius: 50%;
+  }
+  :host([data-theme="mushroom"]) .item.needed .product-icon {
+    background: color-mix(in srgb, var(--hi-needed) 18%, var(--hi-surface));
+    color: var(--hi-needed);
+  }
+  :host([data-theme="mushroom"]) .item.purchased .product-icon {
+    background: color-mix(in srgb, var(--hi-purchased) 18%, var(--hi-surface));
+    color: var(--hi-purchased);
+  }
 `;

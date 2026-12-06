@@ -249,3 +249,18 @@ test("Icelandic admin panel, directory preview and creation, device confirmation
   await panel.getByRole("button", { name: "Sækja afrit fyrir breytingar" }).waitFor();
   await page.close();
 });
+
+test("Bubble Card is the default and Mushroom can override it per card", async () => {
+  const page = await browser.newPage();
+  const card = await fixture(page);
+  await card.getByRole("tab", { name: "Shopping list" }).waitFor();
+  assert.equal(await card.getAttribute("data-theme"), "bubble");
+  await card.evaluate((element) => element.setConfig({ theme: "mushroom" }));
+  assert.equal(await card.getAttribute("data-theme"), "mushroom");
+  assert.equal(await card.evaluate((element) =>
+    getComputedStyle(element).getPropertyValue("--hi-radius").trim()), "14px");
+  await card.evaluate((element) => element.setConfig({}));
+  await page.evaluate(() => { window.fixture.state.settings.theme = "mushroom"; window.fixture.push(); });
+  assert.equal(await card.getAttribute("data-theme"), "mushroom");
+  await page.close();
+});
