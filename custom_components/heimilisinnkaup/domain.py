@@ -3,6 +3,7 @@
 from copy import deepcopy
 from datetime import date, datetime, timedelta, timezone
 import re
+from math import ceil
 from statistics import mean
 from uuid import uuid4
 
@@ -274,6 +275,7 @@ def _purchase_stats(product, now, minimum, fraction, enabled):
     return {
         "last_purchase": recent["at"],
         "average_days": interval,
+        "next_purchase": (dates[-1] + timedelta(days=ceil(interval))).isoformat() if interval is not None else None,
         "days_since": elapsed,
         "check_stock": enabled and interval is not None and product["request"] is None and elapsed >= fraction * interval,
     }

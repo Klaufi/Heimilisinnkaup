@@ -166,6 +166,7 @@ class DomainTests(TestCase):
         home_now = datetime(2026, 11, 19, 10, tzinfo=ZoneInfo("Europe/Helsinki"))
         stats = domain.hints(self.state, home_now)[product["id"]]
         self.assertEqual(stats["average_days"], 10)
+        self.assertEqual(stats["next_purchase"], "2026-11-20")
         self.assertEqual(stats["days_since"], 9)
         self.assertTrue(stats["check_stock"])
         self.assertEqual(stats["last_purchase"], "2026-11-09T22:00:00+00:00")

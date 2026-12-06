@@ -264,3 +264,28 @@ test("Bubble Card is the default and Mushroom can override it per card", async (
   assert.equal(await card.getAttribute("data-theme"), "mushroom");
   await page.close();
 });
+
+test("holding a fixed product shows purchase history and forecast", async () => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 820 } });
+  const card = await fixture(page);
+  await card.getByRole("heading", { name: "Towels" }).waitFor();
+  await page.evaluate(() => {
+    window.fixture.state.hints.a = {
+      last_purchase: "2026-12-01", next_purchase: "2027-01-01",
+    };
+    window.fixture.push();
+  });
+  const row = card.locator("article").filter({ hasText: "Towels" });
+  const details = row.locator("[data-product-hold]");
+  await details.click();
+  assert.equal(await card.getByRole("dialog").count(), 0);
+  await details.click({ delay: 600 });
+  const dialog = card.getByRole("dialog", { name: "Towels" });
+  await dialog.getByText("Dec 1, 2026").waitFor();
+  await dialog.getByText("Jan 1, 2027").waitFor();
+  await dialog.getByRole("button", { name: "Close" }).click();
+  await row.getByRole("button", { name: "More actions" }).click();
+  await dialog.getByRole("button", { name: "Purchase details" }).click();
+  await dialog.getByText("Estimated next purchase").waitFor();
+  await page.close();
+});

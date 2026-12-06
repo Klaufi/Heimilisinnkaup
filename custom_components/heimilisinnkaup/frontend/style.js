@@ -223,6 +223,7 @@ export const styles = `
   :host([data-theme="bubble"]) .item.needed .product-icon { color: var(--hi-needed); }
   :host([data-theme="bubble"]) .item .actions { gap: 2px; }
   :host([data-theme="bubble"]) .item .action.request { background: var(--hi-surface); }
+  [data-product-hold] { user-select: none; -webkit-touch-callout: none; }
   .store-fit { color: var(--hi-purchased); }
   .list-shortcut {
     display: flex; align-items: center; gap: 10px; text-align: start; width: 100%;

@@ -477,7 +477,7 @@ export class HouseholdShoppingCard extends HTMLElement {
       button(t("increment"), () => this.execute("edit_request", { ...key, quantity: req.quantity == null ? 1 : req.quantity + 1 }),
         { symbol: "mdi:plus", iconOnly: true, disabled: req.quantity >= 999, "data-focus": `${product.id}-plus` }));
     return node("article", { className: `item ${req ? "needed" : "purchased"}` },
-      node("div", { className: "primary-details" }, node("div", { className: "product-icon" }, icon(product.icon || "mdi:cart-outline")),
+      node("div", { className: "primary-details", ...(!product.temporary && this.productHold(product)) }, node("div", { className: "product-icon" }, icon(product.icon || "mdi:cart-outline")),
         node("div", { className: "details" }, node("h3", {}, product.name), purchaseStatus || status,
           req && node("div", { className: "meta" }, node("time", { datetime: req.at }, this.date(req.at)), node("span", {}, this.preferredText(req.stores)),
             this.fitsHere(product) && node("span", { className: "store-fit" }, t("preferredHere"))),
@@ -490,11 +490,55 @@ export class HouseholdShoppingCard extends HTMLElement {
         button(t("options"), () => this.productMenu(product), { iconOnly: true, symbol: "mdi:dots-vertical", "data-focus": `${product.id}-menu` })));
   }
 
+  productHold(product) {
+    let start;
+    let timer;
+    const cancel = () => {
+      clearTimeout(timer);
+      start = null;
+    };
+    return {
+      "data-product-hold": "",
+      onpointerdown: (event) => {
+        if (!event.isPrimary || event.button !== 0) return;
+        cancel();
+        const target = event.currentTarget;
+        start = { x: event.clientX, y: event.clientY };
+        timer = setTimeout(() => {
+          cancel();
+          if (target.isConnected) this.purchaseInfo(product);
+        }, 550);
+      },
+      onpointermove: (event) => {
+        if (start && Math.hypot(event.clientX - start.x, event.clientY - start.y) > 10) cancel();
+      },
+      onpointerup: cancel,
+      onpointercancel: cancel,
+      onpointerleave: cancel,
+      oncontextmenu: (event) => event.preventDefault(),
+    };
+  }
+
+  purchaseInfo(product) {
+    const t = this.t;
+    const stats = this.snapshot.hints?.[product.id];
+    const last = stats?.last_purchase ?? this.history.find(({ product: item }) => item.id === product.id)?.purchase.at;
+    const detail = (label, value) => node("div", { className: "preview-card stack" },
+      node("strong", {}, t(label)), node("p", {}, value));
+    const dialog = this.openDialog(product.name);
+    dialog.body.append(
+      detail("lastPurchaseLabel", last ? this.date(last) : t("neverPurchased")),
+      detail("nextPurchaseLabel", stats?.next_purchase ? this.date(stats.next_purchase) : t("forecastUnavailable")),
+    );
+  }
+
   productMenu(product) {
     const t = this.t;
     const menu = this.openDialog(product.name);
     const id = { id: product.id, revision: product.revision };
     menu.body.append(node("div", { className: "stack" },
+      !product.temporary && button(t("purchaseInfo"), () => { menu.close(); this.purchaseInfo(product); },
+        { symbol: "mdi:history", style: "secondary" }),
       button(t(product.request ? "editRequest" : "request"), () => { menu.close(); this.editRequest(product); },
         { symbol: product.request ? "mdi:pencil-outline" : "mdi:plus", style: "secondary" }),
       product.request && button(t("buyAt"), () => { menu.close(); this.purchaseAt(product); }, { symbol: "mdi:map-marker-outline", style: "secondary" }),
