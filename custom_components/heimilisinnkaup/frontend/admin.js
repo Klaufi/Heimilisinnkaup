@@ -3,6 +3,30 @@ import { appendNodes, button, checkbox, checkedLabel, icon, input, label, node, 
 import { membersPanel, transferPanel } from "./data-admin.js";
 import { storesPanel } from "./store-admin.js";
 
+let iconNames;
+let nextIconListId = 0;
+
+function mdiIconInput(value) {
+  const listId = `heimilisinnkaup-mdi-icons-${++nextIconListId}`;
+  const field = input(value, { pattern: "mdi:[a-z0-9\\-]+", maxlength: 100, list: listId });
+  const options = node("datalist", { id: listId });
+  const preview = icon(value);
+  const updatePreview = () => preview.setAttribute("icon", field.value);
+  field.addEventListener("input", updatePreview);
+  field.addEventListener("focus", async () => {
+    iconNames ??= fetch("/static/mdi/iconList.json").then((response) => {
+      if (!response.ok) throw new Error("Icon list unavailable");
+      return response.json();
+    }).then((icons) => icons.map(({ name }) => `mdi:${name}`)).catch(() => {
+      iconNames = undefined;
+      return [];
+    });
+    const names = await iconNames;
+    options.replaceChildren(...names.map((name) => node("option", { value: name })));
+  }, { once: true });
+  return { field, element: node("span", { className: "row" }, preview, field, options) };
+}
+
 const SECTIONS = {
   setup: ["mdi:clipboard-list-outline", setupPanel],
   catalog: ["mdi:view-list-outline", catalogPanel],
@@ -76,6 +100,9 @@ function catalogPanel(card, panel, refresh) {
   const products = values(card.snapshot.products).filter((item) => !item.archived && !item.temporary);
   const categories = values(card.snapshot.categories).filter((item) => !item.archived);
   const sorted = (a, b) => card.compare(a.name, b.name);
+  const withIcon = (item, fallback) => node("span", { className: "catalog-name" },
+    node("span", { className: "catalog-icon" }, icon(item.icon || fallback)),
+    node("span", {}, item.name));
   const starter = button(t("starter"), () => {
     const dialog = card.openDialog(t("starter"));
     card.form(dialog, [node("p", {}, t("starterCheck"))], async () => {
@@ -85,13 +112,13 @@ function catalogPanel(card, panel, refresh) {
   appendNodes(panel, node("div", { className: "actions left" }, starter),
     node("div", { className: "bar" }, node("h4", {}, t("categories")),
       button(t("newCategory"), () => editCategory(card, null, refresh), { symbol: "mdi:plus", style: "secondary" })),
-    ...categories.sort(sorted).map((item) => recordRow(item.name, item.icon,
+    ...categories.sort(sorted).map((item) => recordRow(withIcon(item, "mdi:shape-outline"), null,
       button(t("edit"), () => editCategory(card, item, refresh), { symbol: "mdi:pencil-outline" }),
       button(t("archive"), () => archiveCategory(card, item, categories, products, refresh), { symbol: "mdi:archive-outline" }))),
     !categories.length && node("p", { className: "empty" }, t("empty")),
     node("div", { className: "bar" }, node("h4", {}, t("products")),
       button(t("newProduct"), () => editProduct(card, null, categories, refresh), { symbol: "mdi:plus", style: "secondary" })),
-    ...products.sort(sorted).map((item) => recordRow(item.name, card.snapshot.categories?.[item.category]?.name || t("other"),
+    ...products.sort(sorted).map((item) => recordRow(withIcon(item, "mdi:cart-outline"), card.snapshot.categories?.[item.category]?.name || t("other"),
       button(t("edit"), () => editProduct(card, item, categories, refresh), { symbol: "mdi:pencil-outline" }),
       button(t("archive"), () => archive(card, "product_archive", item, refresh), { symbol: "mdi:archive-outline" }))),
     !products.length && node("p", { className: "empty" }, t("empty")));
@@ -101,9 +128,9 @@ function editCategory(card, item, refresh) {
   const t = card.t;
   const dialog = card.openDialog(item?.name ?? t("newCategory"));
   const name = input(item?.name, { required: true, maxlength: 160 });
-  const glyph = input(item?.icon ?? "mdi:shape-outline", { pattern: "mdi:[a-z0-9-]+", maxlength: 100 });
-  card.form(dialog, [label(t("name"), name), label(t("icon"), glyph)], async () => {
-    await card.mutate("category_save", { ...(item && { id: item.id, revision: item.revision }), name: name.value, icon: glyph.value || "mdi:shape-outline" });
+  const glyph = mdiIconInput(item?.icon ?? "mdi:shape-outline");
+  card.form(dialog, [label(t("name"), name), label(t("icon"), glyph.element)], async () => {
+    await card.mutate("category_save", { ...(item && { id: item.id, revision: item.revision }), name: name.value, icon: glyph.field.value || "mdi:shape-outline" });
     refresh();
   });
 }
@@ -131,17 +158,17 @@ function editProduct(card, item, categories, refresh) {
   }
   const name = input(item?.name, { required: true, maxlength: 160 });
   const category = select(categories.map(({ id, name }) => [id, name]), item?.category ?? categories[0].id, { required: true });
-  const glyph = input(item?.icon ?? "mdi:cart-outline", { pattern: "mdi:[a-z0-9-]+", maxlength: 100 });
+  const glyph = mdiIconInput(item?.icon ?? "mdi:cart-outline");
   const quantity = input(item?.default_quantity ?? 1, { type: "number", required: true, min: 1, max: 999, step: 1 });
   const unit = input(item?.unit, { maxlength: 40 });
   const preferred = card.labelledStores(item?.preferred_stores ?? []);
   card.form(dialog, [label(t("name"), name),
-    node("div", { className: "columns" }, label(t("category"), category), label(t("icon"), glyph)),
+    node("div", { className: "columns" }, label(t("category"), category), label(t("icon"), glyph.element)),
     node("div", { className: "columns" }, label(t("defaultQuantity"), quantity), label(t("unit"), unit)),
     node("fieldset", {}, node("legend", {}, t("preferred")), preferred.element)], async () => {
     await card.mutate("product_save", {
       ...(item && { id: item.id, revision: item.revision }), name: name.value, category: category.value,
-      icon: glyph.value || "mdi:cart-outline", default_quantity: Number(quantity.value), unit: unit.value || null, preferred_stores: preferred.values(),
+      icon: glyph.field.value || "mdi:cart-outline", default_quantity: Number(quantity.value), unit: unit.value || null, preferred_stores: preferred.values(),
     });
     refresh();
   });

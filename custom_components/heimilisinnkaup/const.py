@@ -1,7 +1,7 @@
 """Integration constants and defaults."""
 
 DOMAIN = "heimilisinnkaup"
-VERSION = "0.1.0-beta.1"
+VERSION = "0.1.0-beta.2"
 STORE_KEY = f"{DOMAIN}.household"
 RESOURCE_PATH = f"/{DOMAIN}/frontend"
 RESOURCE_URL = f"{RESOURCE_PATH}/heimilisinnkaup-card.js?v={VERSION}"

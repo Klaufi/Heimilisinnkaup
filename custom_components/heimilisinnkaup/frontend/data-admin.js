@@ -30,7 +30,6 @@ async function editMember(card, member, refresh) {
       replaced.add(key);
     }
   }
-  const confirm = checkbox(!replaced.size && checked.size > 0 && [...checked.values()].every((item) => item.confirmed));
   const recipients = node("fieldset", {}, node("legend", {}, t("notificationMode")));
   const items = node("div", { className: "choices" });
   const results = node("div", { className: "stack", role: "status" });
@@ -45,8 +44,8 @@ async function editMember(card, member, refresh) {
     }
     return [...all.values()].filter((item) => mode.value === "manual" || discovery.suggested.includes(item.id) || checked.has(`${item.kind}:${item.id}`) || replaced.has(`${item.kind}:${item.id}`));
   };
-  const selected = (confirmed) => mode.value === "off" ? [] : [...checked.values()].map(({ kind, id, binding }) => ({
-    kind, id, confirmed, ...(binding ? { binding } : {}),
+  const selected = () => mode.value === "off" ? [] : [...checked.values()].map(({ kind, id, binding }) => ({
+    kind, id, confirmed: true, ...(binding ? { binding } : {}),
   }));
   const render = () => {
     recipients.hidden = mode.value === "off";
@@ -62,7 +61,6 @@ async function editMember(card, member, refresh) {
       box.addEventListener("change", () => {
         if (box.checked) checked.set(key, item);
         else checked.delete(key);
-        confirm.checked = false;
         results.replaceChildren();
       });
       return checkedLabel(node("span", { className: "details" }, node("strong", {}, item.name),
@@ -94,17 +92,14 @@ async function editMember(card, member, refresh) {
   person.addEventListener("change", () => {
     checked.clear();
     replaced.clear();
-    confirm.checked = false;
     results.replaceChildren();
     updatePerson();
   });
   mode.addEventListener("change", () => {
-    if (mode.value !== member?.mode) confirm.checked = false;
     suggest();
     render();
   });
   user.addEventListener("change", () => {
-    confirm.checked = false;
     if (!name.value) name.value = initial.users.find(({ id }) => id === user.value)?.name || "";
   });
   const test = taskButton(card, t("test"), async () => {
@@ -113,24 +108,20 @@ async function editMember(card, member, refresh) {
       return;
     }
     const response = await card.query("notify_test", {
-      recipients: selected(true), language: card.language,
+      recipients: selected(), language: card.language,
       dashboard_path: card.snapshot.settings?.dashboard_path || "/lovelace",
     });
     results.replaceChildren(node("h4", {}, t("testSummary")), ...response.results.map((result) =>
       node("p", {}, result.id, " · ", t(result.ok ? "testSent" : result.error === "unavailable" ? "unavailableDevice" : "testFailed"))));
   }, status, { style: "secondary", symbol: "mdi:bell-ring-outline" });
-  recipients.append(items, checkedLabel(t("confirmDevices"), confirm), node("div", { className: "actions left" }, test), status, results);
+  recipients.append(items, node("div", { className: "actions left" }, test), status, results);
   suggest();
   render();
   card.form(dialog, [label(t("name"), name), node("div", { className: "columns" },
     label(t("haUser"), user), label(t("haPerson"), person)), label(t("notificationMode"), mode), recipients], async () => {
-    if (mode.value !== "off" && checked.size && !confirm.checked) {
-      dialog.setError(t("confirmDevices"));
-      return false;
-    }
     await card.mutate("member_save", {
       ...(member ? { id: member.id, revision: member.revision } : {}), name: name.value, person: person.value || null,
-      user_id: user.value || null, mode: mode.value, recipients: selected(confirm.checked),
+      user_id: user.value || null, mode: mode.value, recipients: selected(),
     });
     refresh();
   });

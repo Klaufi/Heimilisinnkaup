@@ -111,6 +111,13 @@ export const styles = `
   .dialog-error:empty { display: none; }
   .admin-menu { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 10rem),1fr)); gap: 6px; }
   .admin-menu .action { justify-content: flex-start; }
+  .catalog-name { display: flex; align-items: center; gap: 8px; }
+  .catalog-icon {
+    display: grid; place-items: center; width: 30px; height: 30px; flex: none;
+    border-radius: 50%; background: var(--hi-chip); color: var(--hi-shopping);
+    --mdc-icon-size: 19px;
+  }
+  .admin-row .details:has(.catalog-name) > .meta { margin-inline-start: 38px; }
   .admin-row { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 7px 10px; }
   .field { display: grid; gap: 4px; min-width: 0; }
   .field span, legend { font-size: .87rem; font-weight: 620; }
@@ -223,6 +230,7 @@ export const styles = `
   :host([data-theme="bubble"]) .item .actions { gap: 2px; }
   :host([data-theme="bubble"]) .item .action.request { background: var(--hi-surface); }
   [data-product-hold] { user-select: none; -webkit-touch-callout: none; }
+  .street-map { display: block; width: 100%; height: 260px; border: 0; border-radius: 12px; }
   .store-fit { color: var(--hi-purchased); }
   .list-shortcut {
     display: flex; align-items: center; gap: 10px; text-align: start; width: 100%;

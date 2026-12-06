@@ -224,6 +224,14 @@ test("Icelandic admin panel, directory preview and creation, device confirmation
   await panel.getByLabel("Velja allar sýnilegar").check();
   await panel.getByRole("button", { name: "Forskoða", exact: true }).click();
   await panel.getByRole("img", { name: "Staðsetning og radíus" }).waitFor();
+  assert.equal(await panel.locator("iframe").count(), 0);
+  await page.route("https://www.openstreetmap.org/export/embed.html?*", (route) =>
+    route.fulfill({ contentType: "text/html", body: "Map preview" }));
+  await panel.getByRole("button", { name: "Sýna landakort (OpenStreetMap)" }).click();
+  const map = panel.locator("iframe[title='Landakort OpenStreetMap']");
+  await map.waitFor();
+  assert.equal(new URL(await map.getAttribute("src")).searchParams.get("marker"), "64,-21");
+  await panel.getByRole("link", { name: "Opna í OpenStreetMap" }).waitFor();
   await panel.getByRole("button", { name: "Staðfesta", exact: true }).click();
   await panel.getByText("Zone stofnað").waitFor();
   const zone = await page.evaluate(() => window.fixture.calls.find(({ type }) => type === "zone/create"));
@@ -236,7 +244,7 @@ test("Icelandic admin panel, directory preview and creation, device confirmation
   await panel.getByLabel("Person fyrir staðsetningu").selectOption("person.test");
   await panel.getByRole("button", { name: "Senda prufutilkynningu" }).click();
   await panel.getByText("Sendingarniðurstaða").waitFor();
-  await panel.getByLabel("Ég staðfesti valin tilkynningatæki.").check();
+  assert.equal(await panel.getByLabel("Ég staðfesti valin tilkynningatæki.").count(), 0);
   assert.equal(await panel.getByLabel("Heiti", { exact: true }).inputValue(), "Test member");
   await panel.getByRole("button", { name: "Vista", exact: true }).click();
   await panel.locator(".admin-row").getByText("Test member", { exact: true }).waitFor();
@@ -287,5 +295,21 @@ test("holding a fixed product shows purchase history and forecast", async () => 
   await row.getByRole("button", { name: "More actions" }).click();
   await dialog.getByRole("button", { name: "Purchase details" }).click();
   await dialog.getByText("Estimated next purchase").waitFor();
+  await page.close();
+});
+
+test("category icon field suggests icons served by Home Assistant", async () => {
+  const page = await browser.newPage();
+  await page.route("**/static/mdi/iconList.json", (route) =>
+    route.fulfill({ json: [{ name: "cart" }, { name: "toothbrush" }] }));
+  const panel = await fixture(page, { admin: true, panel: true });
+  await panel.getByRole("button", { name: "Products and categories" }).click();
+  await panel.locator(".catalog-icon ha-icon[icon='mdi:shape-outline']").first().waitFor({ state: "attached" });
+  await panel.locator(".admin-row").filter({ hasText: "Towels" }).locator(".catalog-icon ha-icon[icon='mdi:cart-outline']").waitFor({ state: "attached" });
+  await panel.getByRole("button", { name: "New category" }).click();
+  const field = panel.locator("input[list]");
+  await field.fill("mdi:cart");
+  await panel.locator('datalist option[value="mdi:toothbrush"]').waitFor({ state: "attached" });
+  assert.equal(await field.evaluate((input) => input.checkValidity()), true);
   await page.close();
 });

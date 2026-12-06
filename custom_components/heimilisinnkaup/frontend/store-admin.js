@@ -204,7 +204,27 @@ async function directory(card, refresh) {
 
 function coordinates(t, point) {
   if (point.latitude == null || point.longitude == null) return null;
-  return node("p", { className: "meta" }, `${t("latitude")} ${point.latitude}`, `${t("longitude")} ${point.longitude}`, `${point.radius} m`);
+  return node("p", { className: "meta" }, node("span", {}, `${t("latitude")} ${point.latitude}`),
+    node("span", {}, `${t("longitude")} ${point.longitude}`), node("span", {}, `${point.radius} m`));
+}
+
+function streetMap(t, { latitude, longitude }) {
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude) || Math.abs(latitude) > 85) return null;
+  const map = node("div", { className: "stack" });
+  const href = `https://www.openstreetmap.org/?mlat=${latitude}&mlon=${longitude}#map=18/${latitude}/${longitude}`;
+  map.append(button(t("showStreetMap"), () => {
+    const latSpan = 0.0025;
+    const lonSpan = latSpan / Math.cos(latitude * Math.PI / 180);
+    const bbox = [Math.max(-180, longitude - lonSpan), latitude - latSpan,
+      Math.min(180, longitude + lonSpan), latitude + latSpan];
+    const params = new URLSearchParams({ bbox: bbox.join(","), layer: "mapnik", marker: `${latitude},${longitude}` });
+    map.replaceChildren(
+      node("iframe", { className: "street-map", title: t("streetMap"), referrerpolicy: "no-referrer",
+        src: `https://www.openstreetmap.org/export/embed.html?${params}` }),
+      node("a", { className: "link", href, target: "_blank", rel: "noopener noreferrer" }, t("openStreetMap")),
+    );
+  }, { style: "secondary", symbol: "mdi:map-outline" }));
+  return map;
 }
 
 function localMap(t, point, otherPoints) {
@@ -310,9 +330,9 @@ async function previewDialog(card, initial, refresh) {
       const mapPoints = [...row.overlaps, ...row.candidates.filter((candidate) =>
         candidate.entity_id !== row.zone?.entity_id && !row.overlaps.some((overlap) => overlap.entity_id === candidate.entity_id))];
       return node("article", { className: "preview-card" },
-        node("h4", {}, store.name), node("p", { className: "meta" }, store.address, t(STATUS[row.status] ?? "ambiguous")),
+        node("h4", {}, store.name), node("p", { className: "meta" }, node("span", {}, store.address), node("span", {}, t(STATUS[row.status] ?? "ambiguous"))),
         node("details", {}, node("summary", {}, t("weekly")), weeklyText(t, store.hours)),
-        localMap(t, store, mapPoints), coordinates(t, store),
+        localMap(t, store, mapPoints), streetMap(t, store), coordinates(t, store),
         row.overlaps.length > 0 && node("p", { className: "notice" }, t("overlap"), " · ",
           row.overlaps.map(({ name, distance_m }) => `${name} (${distance_m} m)`).join(", ")),
         row.candidates.length > 0 && node("p", { className: "meta" }, t("zoneCandidates"),
