@@ -1,0 +1,9 @@
+# Never publish personal settings or unreviewed catalog coordinates.
+private_import/
+data_draft/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+node_modules/

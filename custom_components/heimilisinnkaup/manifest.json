@@ -1,0 +1,12 @@
+{
+  "domain": "heimilisinnkaup",
+  "name": "Heimilisinnkaup",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["frontend", "panel_custom", "person", "websocket_api", "zone"],
+  "documentation": "https://www.home-assistant.io/docs/configuration/",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

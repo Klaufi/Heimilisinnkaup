@@ -1,0 +1,56 @@
+{
+  "title": "Household shopping",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Household shopping",
+        "description": "Choose the language and whether to start with a general product catalog. You can finish setting up stores, household members and notifications using the settings button on the Heimilisinnkaup dashboard card.",
+        "data": {
+          "language": "Language",
+          "starter_catalog": "Add a starter product catalog"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "The household is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Language and household settings",
+        "description": "Use the settings button on the Heimilisinnkaup dashboard card to manage products, stores, household members, notifications and backups.",
+        "data": {
+          "language": "Language"
+        }
+      }
+    },
+    "abort": {
+      "unavailable": "The integration is unavailable."
+    },
+    "error": {
+      "cannot_save": "The settings could not be saved."
+    }
+  },
+  "selector": {
+    "language": {
+      "options": {
+        "ha": "Home Assistant language",
+        "is": "Icelandic",
+        "en": "English"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pending_products": {
+        "name": "Pending products"
+      }
+    }
+  },
+  "exceptions": {
+    "storage_error": {
+      "message": "The local household data could not be loaded or saved."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Heimilisinnkaup",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Heimilisinnkaup",
+        "description": "Veldu tungumál og hvort byrja eigi með almenna vöruskrá. Þú getur stillt verslanir, heimilismeðlimi og tilkynningar með stillingahnappinum á Heimilisinnkaupakortinu.",
+        "data": {
+          "language": "Tungumál",
+          "starter_catalog": "Bæta við almennri byrjunarvöruskrá"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Heimilið hefur þegar verið stillt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tungumál og heimilisstillingar",
+        "description": "Notaðu stillingahnappinn á Heimilisinnkaupakortinu til að stýra vörum, verslunum, heimilismeðlimum, tilkynningum og afritum.",
+        "data": {
+          "language": "Tungumál"
+        }
+      }
+    },
+    "abort": {
+      "unavailable": "Viðbótin er ótiltæk."
+    },
+    "error": {
+      "cannot_save": "Ekki tókst að vista stillingarnar."
+    }
+  },
+  "selector": {
+    "language": {
+      "options": {
+        "ha": "Tungumál Home Assistant",
+        "is": "Íslenska",
+        "en": "Enska"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pending_products": {
+        "name": "Vörur á innkaupalista"
+      }
+    }
+  },
+  "exceptions": {
+    "storage_error": {
+      "message": "Ekki tókst að hlaða eða vista staðbundin heimilisgögn."
+    }
+  }
+}
