@@ -265,8 +265,7 @@ class ZoneAdapter:
                 for field in ("name", "address", "hours", "enabled"):
                     store[field] = existing[field]
             can_create = (
-                status == "ambiguous" and bool(candidates)
-                and all(not _matches(store, candidate) for candidate in candidates)
+                status in ("missing", "ambiguous")
                 and store["latitude"] is not None
             )
             if can_create and choice.get("create"):

@@ -197,8 +197,6 @@ async function directory(card, refresh) {
   };
   area.addEventListener("change", update);
   appendNodes(dialog.body, label(t("area"), area),
-    listing.draft && node("p", { className: "muted" }, t("draftDirectory")),
-    listing.attribution && node("p", { className: "muted" }, t("attribution"), " · ", listing.attribution),
     results);
 }
 
@@ -293,7 +291,6 @@ async function previewDialog(card, initial, refresh) {
   const footer = node("div", { className: "actions left" });
   const status = node("p", { role: "status" });
   const edits = new Map();
-  let changed = false;
   let confirmation;
   const read = () => {
     const result = { ...choices };
@@ -305,17 +302,13 @@ async function previewDialog(card, initial, refresh) {
     }
     return result;
   };
-  const currentInput = () => ({ ...data, ...(Object.keys(choices).length ? { choices } : {}) });
-  const needsUpdate = () => {
-    changed = true;
-    confirm.disabled = true;
-  };
+  const currentInput = () => ({ ...data, choices: read() });
   const render = () => {
     edits.clear();
     entries.replaceChildren(...preview.stores.map((row) => {
       const store = row.store;
       const chosen = choices[store.id] ?? {};
-      const zone = select([["", t("noZone")], ...(row.can_create || chosen.create ? [["create", t("zoneNew")]] : []),
+      const zone = select([["", t("noZone")], ...(row.can_create || row.status === "missing" || chosen.create ? [["create", t("zoneNew")]] : []),
         ...zoneOptions(zones, t, row.zone?.entity_id)], chosen.create ? "create" : chosen.zone ?? row.zone?.entity_id ?? "");
       const latitude = input(store.latitude, { type: "number", min: -90, max: 90, step: "any" });
       const longitude = input(store.longitude, { type: "number", min: -180, max: 180, step: "any" });
@@ -325,7 +318,9 @@ async function previewDialog(card, initial, refresh) {
       };
       zone.addEventListener("change", updateDisabled);
       updateDisabled();
-      for (const field of [zone, latitude, longitude, radius]) field.addEventListener("input", needsUpdate);
+      for (const field of [zone, latitude, longitude, radius]) {
+        field.addEventListener("input", () => { confirmation = null; });
+      }
       edits.set(store.id, { zone, latitude, longitude, radius });
       const mapPoints = [...row.overlaps, ...row.candidates.filter((candidate) =>
         candidate.entity_id !== row.zone?.entity_id && !row.overlaps.some((overlap) => overlap.entity_id === candidate.entity_id))];
@@ -347,13 +342,12 @@ async function previewDialog(card, initial, refresh) {
     [preview, zones] = await Promise.all([card.query("zone_preview", { ...data, choices: updated }), card.query("zones")]);
     choices = updated;
     confirmation = null;
-    changed = false;
     confirm.disabled = false;
     result.replaceChildren();
     render();
   }, status, { style: "secondary", symbol: "mdi:refresh" });
   const confirm = taskButton(card, t("confirm"), async () => {
-    if (changed) return;
+    if ([...entries.querySelectorAll("input")].some((field) => !field.reportValidity())) return;
     if (!confirmation) {
       const payload = currentInput();
       const plan = await card.query("zone_prepare", payload);

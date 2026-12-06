@@ -232,10 +232,13 @@ test("Icelandic admin panel, directory preview and creation, device confirmation
   await map.waitFor();
   assert.equal(new URL(await map.getAttribute("src")).searchParams.get("marker"), "64,-21");
   await panel.getByRole("link", { name: "Opna í OpenStreetMap" }).waitFor();
+  await panel.getByRole("dialog").last().locator("select").selectOption({ label: "Stofna Zone" });
   await panel.getByRole("button", { name: "Staðfesta", exact: true }).click();
   await panel.getByText("Zone stofnað").waitFor();
   const zone = await page.evaluate(() => window.fixture.calls.find(({ type }) => type === "zone/create"));
   assert.equal(zone.radius, 40);
+  const preparation = await page.evaluate(() => window.fixture.calls.find(({ action }) => action === "zone_prepare"));
+  assert.equal(preparation.data.choices.store1.create, true);
   assert.equal(zone.icon, "mdi:cart");
   await panel.getByRole("dialog").last().getByRole("button", { name: "Loka", exact: true }).last().click();
   await panel.getByRole("dialog").getByRole("button", { name: "Loka", exact: true }).click();
