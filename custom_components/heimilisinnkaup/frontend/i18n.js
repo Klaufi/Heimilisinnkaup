@@ -49,8 +49,6 @@ const terms = {
   emptyProducts: ["Engar fastar vörur hafa verið skráðar.", "No regular products have been added."],
   emptyHistory: ["Engin kaup hafa verið skráð.", "No purchases have been recorded."],
   neededCount: ["{count} vörutegundir vantar", "{count} items needed"],
-  recentCount: ["{count} kaup síðustu 7 daga", "{count} purchases in the last 7 days"],
-  activeCount: ["{count} að versla", "{count} shopping"],
   temporary: ["Tímabundin vara", "Temporary item"],
   addTemporary: ["Bæta við tímabundinni vöru", "Add temporary item"],
   more: ["Sjá fleiri kaup", "Show more purchases"],

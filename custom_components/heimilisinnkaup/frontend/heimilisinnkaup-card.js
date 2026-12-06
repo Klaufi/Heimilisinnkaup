@@ -315,10 +315,6 @@ export class HouseholdShoppingCard extends HTMLElement {
     this.history.sort((a, b) => b.day.localeCompare(a.day) || b.moment - a.moment);
     const pending = values(this.snapshot.products).filter((p) => !!p.request);
     const fixed = values(this.snapshot.products).filter((p) => !p.archived && !p.temporary);
-    const today = this.calendarDay(new Date().toISOString());
-    const oldest = new Date(Date.parse(today) - 6 * 86_400_000).toISOString().slice(0, 10);
-    const recent = this.history.filter(({ day }) => day >= oldest && day <= today).length;
-    const shopCount = values(this.snapshot.sessions).length;
     const tabs = ["list", "products", ...(this.settings.show_history ? ["history"] : [])];
     if (!tabs.includes(this.tab)) this.tab = "list";
     const toolbar = node("div", { className: "actions" },
@@ -357,10 +353,6 @@ export class HouseholdShoppingCard extends HTMLElement {
     card.append(node("div", { className: "card" },
       node("header", { className: "top" }, node("div", { className: "brand" },
         node("div", { className: "brand-icon" }, icon("mdi:cart-variant")), node("h1", {}, t("app"))), toolbar),
-      node("div", { className: "badges" },
-        this.badge(t("neededCount", { count: pending.length }), "needed", "mdi:format-list-bulleted"),
-        this.badge(t("recentCount", { count: recent }), "purchased", "mdi:check-circle-outline"),
-        this.settings.show_shopping_status && this.badge(t("activeCount", { count: shopCount }), "shopping", "mdi:cart-outline")),
       this.snapshot.is_admin && !this.snapshot.settings?.onboarded && node("div", { className: "notice" },
         node("strong", {}, t("setup")), button(t("settings"), () => adminMenu(this, "setup"), { style: "secondary" })),
       this.notice && this.noticeElement(),

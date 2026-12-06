@@ -36,7 +36,6 @@ export const styles = `
   .actions, .row { flex-wrap: wrap; }
   .actions { justify-content: flex-end; }
   .left { justify-content: flex-start; }
-  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
   .badge { width: fit-content; font-size: .86rem; line-height: 1.3; padding: 6px 11px; border-radius: 999px; }
   .badge.needed { background: color-mix(in srgb, var(--hi-needed) 15%, transparent); }
   .badge.purchased { background: color-mix(in srgb, var(--hi-purchased) 15%, transparent); }
