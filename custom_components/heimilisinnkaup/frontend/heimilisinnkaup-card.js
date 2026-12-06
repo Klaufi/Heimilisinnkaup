@@ -198,7 +198,7 @@ export class HouseholdShoppingCard extends HTMLElement {
     const options = dateOnly ? { dateStyle: "medium", timeZone: "UTC" } : {
       ...(timeOnly ? {} : { dateStyle: "medium" }), timeStyle: "short", timeZone: this.timeZone,
     };
-    return new Intl.DateTimeFormat(this.language, options).format(date);
+    return new Intl.DateTimeFormat(this.language === "is" ? "is-IS" : "en", options).format(date);
   }
 
   calendarDay(at) {
@@ -343,6 +343,15 @@ export class HouseholdShoppingCard extends HTMLElement {
         this.shadowRoot.getElementById(`tab-${this.tab}`)?.focus();
       },
     })));
+    const listShortcut = this.dataset.theme === "bubble" && this.tab === "products" &&
+      node("button", { type: "button", className: "list-shortcut", onclick: () => {
+        this.tab = "list";
+        this.render();
+        this.shadowRoot.getElementById("tab-list")?.focus();
+      } }, node("span", { className: "product-icon" }, icon("mdi:cart-check")),
+      node("span", { className: "details" }, node("strong", {}, t("list")),
+        node("span", { className: "meta" }, pending.length ? t("neededCount", { count: pending.length }) : t("emptyList"))),
+      icon("mdi:chevron-right"));
     const view = node("section", { className: "content", role: "tabpanel", id: "view", "aria-labelledby": `tab-${this.tab}` },
       this.tab === "list" ? this.listView(pending) : this.tab === "products" ? this.groupProducts(fixed, "emptyProducts") : this.historyView());
     card.append(node("div", { className: "card" },
@@ -356,7 +365,7 @@ export class HouseholdShoppingCard extends HTMLElement {
         node("strong", {}, t("setup")), button(t("settings"), () => adminMenu(this, "setup"), { style: "secondary" })),
       this.notice && this.noticeElement(),
       this.settings.show_shopping_status && this.sessions(),
-      nav, view));
+      nav, listShortcut, view));
     this.content.replaceChildren(card);
     if (focused) {
       for (const item of this.content.querySelectorAll("[data-focus]")) {
@@ -457,6 +466,10 @@ export class HouseholdShoppingCard extends HTMLElement {
     const key = { id: product.id, revision: product.revision };
     const status = node("span", { className: "status-line" }, node("span", { className: "status-icon" },
       icon(req ? "mdi:cart-arrow-down" : "mdi:check-circle-outline")), req ? `${t("pending")} · ${this.actorName(req.actor)}` : t("noRequest"));
+    const latest = !req && this.history.find(({ product: item }) => item.id === product.id);
+    const purchaseStatus = this.dataset.theme === "bubble" && !req && node("span", { className: "meta" },
+      latest ? latest.day === this.calendarDay(new Date().toISOString()) ? t("boughtToday")
+        : t("last", { date: this.date(latest.purchase.at) }) : t("neverPurchased"));
     const quantity = req && node("div", { className: "qty" },
       button(t("decrement"), () => this.execute("edit_request", { ...key, quantity: req.quantity - 1 }),
         { symbol: "mdi:minus", iconOnly: true, disabled: req.quantity == null || req.quantity <= 1, "data-focus": `${product.id}-minus` }),
@@ -465,15 +478,15 @@ export class HouseholdShoppingCard extends HTMLElement {
         { symbol: "mdi:plus", iconOnly: true, disabled: req.quantity >= 999, "data-focus": `${product.id}-plus` }));
     return node("article", { className: `item ${req ? "needed" : "purchased"}` },
       node("div", { className: "primary-details" }, node("div", { className: "product-icon" }, icon(product.icon || "mdi:cart-outline")),
-        node("div", { className: "details" }, node("h3", {}, product.name), status,
-          req && node("div", { className: "meta" }, node("time", { datetime: req.at }, this.date(req.at)), this.preferredText(req.stores),
-            this.fitsHere(product) && t("preferredHere")),
+        node("div", { className: "details" }, node("h3", {}, product.name), purchaseStatus || status,
+          req && node("div", { className: "meta" }, node("time", { datetime: req.at }, this.date(req.at)), node("span", {}, this.preferredText(req.stores)),
+            this.fitsHere(product) && node("span", { className: "store-fit" }, t("preferredHere"))),
           req?.note && node("p", { className: "note" }, req.note))),
       node("div", { className: "actions" }, quantity,
         req ? button(t("bought"), () => this.execute("purchase", {
           ...key, ...(this.knownStore ? { store: this.knownStore } : {}),
         }, t("purchaseSaved")), { style: "purchase", symbol: "mdi:check", "data-focus": `${product.id}-purchase` }) :
-          button(t("request"), () => this.execute("request", key), { style: "request", "data-focus": `${product.id}-request` }),
+          button(this.dataset.theme === "bubble" ? t("addToList") : t("request"), () => this.execute("request", key), { style: "request", symbol: "mdi:plus", "data-focus": `${product.id}-request` }),
         button(t("options"), () => this.productMenu(product), { iconOnly: true, symbol: "mdi:dots-vertical", "data-focus": `${product.id}-menu` })));
   }
 

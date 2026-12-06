@@ -190,8 +190,8 @@ test("real-time shopping, history, batch snapshots, visual editor and responsive
   await card.getByRole("button", { name: "Save", exact: true }).click();
   await card.getByRole("heading", { name: "Milk" }).waitFor();
   await card.getByRole("tab", { name: "All products" }).click();
-  await card.getByText("Off the list").waitFor();
-  await card.getByRole("button", { name: "+ Request", exact: true }).click();
+  await card.getByText("No purchases recorded").waitFor();
+  await card.getByRole("button", { name: "Add to list", exact: true }).click();
   await card.getByRole("tab", { name: "Shopping list" }).click();
   await card.getByRole("heading", { name: "Paper" }).waitFor();
   for (const width of [768, 1280]) {

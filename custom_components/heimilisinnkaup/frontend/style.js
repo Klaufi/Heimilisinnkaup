@@ -186,4 +186,50 @@ export const styles = `
     background: color-mix(in srgb, var(--hi-purchased) 18%, var(--hi-surface));
     color: var(--hi-purchased);
   }
+  :host([data-theme="bubble"]) {
+    --hi-radius: 24px;
+    --hi-chip: var(--secondary-background-color, #f0f1f3);
+    --hi-accent: var(--accent-color, #c24575);
+    --hi-row: color-mix(in srgb, var(--primary-text-color, #202126) 9%, var(--hi-surface));
+    font-family: var(--primary-font-family, Roboto, "Segoe UI", system-ui, sans-serif);
+  }
+  :host([data-theme="bubble"]) ha-card {
+    --ha-card-border-width: 0px;
+    --ha-card-box-shadow: none;
+    background: transparent;
+  }
+  :host([data-theme="bubble"]) .card { gap: 12px; }
+  :host([data-theme="bubble"]) .top { align-items: center; }
+  :host([data-theme="bubble"]) .brand { color: var(--hi-accent); }
+  :host([data-theme="bubble"]) .brand-icon { background: transparent; width: 32px; }
+  :host([data-theme="bubble"]) .brand-icon ha-icon { color: inherit; }
+  :host([data-theme="bubble"]) .group { gap: 7px; }
+  :host([data-theme="bubble"]) .group-title { padding: 8px 5px; color: var(--hi-muted); }
+  :host([data-theme="bubble"]) .group-title::after {
+    content: ""; flex: 1; border-top: 1px solid var(--hi-line); margin-inline-start: 8px;
+  }
+  :host([data-theme="bubble"]) .item {
+    background: var(--hi-row); border: 0; gap: 4px 8px; min-height: 56px;
+    padding: 5px 7px; border-radius: 29px;
+  }
+  :host([data-theme="bubble"]) .item .primary-details { flex: 1 1 10rem; }
+  :host([data-theme="bubble"]) .item .details { min-width: 0; gap: 2px; }
+  :host([data-theme="bubble"]) .item h3 { overflow-wrap: anywhere; }
+  :host([data-theme="bubble"]) .item .product-icon {
+    width: 38px; height: 38px;
+    background: color-mix(in srgb, var(--primary-text-color, #202126) 7%, var(--hi-row));
+    color: var(--hi-muted);
+  }
+  :host([data-theme="bubble"]) .item.needed .product-icon { color: var(--hi-needed); }
+  :host([data-theme="bubble"]) .item .actions { gap: 2px; }
+  :host([data-theme="bubble"]) .item .action.request { background: var(--hi-surface); }
+  .store-fit { color: var(--hi-purchased); }
+  .list-shortcut {
+    display: flex; align-items: center; gap: 10px; text-align: start; width: 100%;
+    border: 0; border-radius: 28px; padding: 6px 12px 6px 7px;
+    font: inherit; color: inherit; background: var(--hi-row); cursor: pointer;
+  }
+  .list-shortcut .details { display: grid; gap: 2px; flex: 1; }
+  .list-shortcut .product-icon { color: var(--hi-purchased); width: 38px; height: 38px; }
+  .list-shortcut:focus-visible { outline: 2px solid var(--hi-shopping); outline-offset: 2px; }
 `;
