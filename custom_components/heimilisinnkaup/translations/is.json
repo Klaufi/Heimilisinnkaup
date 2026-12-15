@@ -45,6 +45,9 @@
     "sensor": {
       "pending_products": {
         "name": "Vörur á innkaupalista"
+      },
+      "store_catalog": {
+        "name": "Verslanaskrá fyrir sjálfvirkni"
       }
     }
   },

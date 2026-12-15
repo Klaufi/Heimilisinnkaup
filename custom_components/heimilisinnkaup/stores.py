@@ -318,3 +318,21 @@ def load_catalog(path: Path, *, draft=False) -> dict:
         "draft": draft,
         "attribution": attribution,
     }
+
+
+def automation_catalog(records: Mapping, now: datetime) -> list[dict]:
+    """Project only enabled, linked stores; never export household activity."""
+    return [
+        {
+            "id": store_id,
+            "name": store["name"],
+            "zone": store["zone"],
+            "enabled": True,
+            "hours": normalize_hours(store["hours"]),
+            "is_open": store_open(store, now),
+        }
+        for store_id, store in sorted(records.items())
+        if store.get("enabled") is True
+        and not store.get("archived")
+        and store.get("zone")
+    ]

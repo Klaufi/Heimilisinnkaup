@@ -45,6 +45,9 @@
     "sensor": {
       "pending_products": {
         "name": "Pending products"
+      },
+      "store_catalog": {
+        "name": "Store catalog for automations"
       }
     }
   },

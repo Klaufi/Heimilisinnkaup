@@ -458,3 +458,46 @@ async def test_remove_and_readd_preserves_household_and_admin_panel_access(hass,
     assert snapshot["settings"]["language"] == "en"
     (previous_item,) = snapshot["products"].values()
     assert previous_item["name"] == "Milk"
+
+
+async def test_optional_store_catalog_entity(hass, monkeypatch):
+    from datetime import datetime, timezone
+    from custom_components.heimilisinnkaup.stores import new_store
+
+    entry = await configure(hass)
+    registry = er.async_get(hass)
+    eid = registry.async_get_entity_id("sensor", DOMAIN, "heimilisinnkaup_store_catalog")
+    assert eid == "sensor.heimilisinnkaup_verslanir"
+    assert registry.async_get(eid).disabled_by is er.RegistryEntryDisabler.INTEGRATION
+    assert hass.states.get(eid) is None
+
+    registry.async_update_entity(eid, disabled_by=None)
+    assert await hass.config_entries.async_reload(entry.entry_id)
+    await hass.async_block_till_done()
+    runtime = entry.runtime_data
+    monkeypatch.setattr(runtime, "now", lambda: datetime(2026, 12, 7, 12, tzinfo=timezone.utc))
+    assert hass.states.get(eid).state == "0"
+
+    def add(state):
+        state["stores"]["market"] = new_store({
+            "name": "Test market", "zone": "zone.test_market",
+            "hours": {"mon": [["10:00", "20:00"]]},
+        }, store_id="market")
+
+    await runtime.transact(add)
+    state = hass.states.get(eid)
+    assert state.state == "1"
+    assert state.attributes["schema_version"] == 1
+    assert state.attributes["stores"][0]["is_open"] is True
+    assert state.attributes["stores"][0]["zone"] == "zone.test_market"
+    assert hass.states.get("sensor.heimilisvorur").state == "0"
+
+    def disable(state):
+        state["stores"]["market"]["enabled"] = False
+
+    await runtime.transact(disable)
+    assert hass.states.get(eid).state == "0"
+    assert hass.states.get(eid).attributes["stores"] == []
+    assert await hass.config_entries.async_unload(entry.entry_id)
+    await hass.async_block_till_done()
+    assert hass.states.get(eid) is None or hass.states.get(eid).state == STATE_UNAVAILABLE
