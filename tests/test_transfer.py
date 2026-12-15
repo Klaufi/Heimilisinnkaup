@@ -315,3 +315,11 @@ class QueryTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(restored["history"][0]["id"], purchase["purchase_id"])
         self.assertEqual(restored["undo"]["revision"], restored["revision"])
         self.assertEqual(len(restored["undo"]["history"]), 1)
+
+
+def test_old_settings_export_defaults_catalog_to_off():
+    state = blank_state()
+    state["settings"].pop("store_catalog_enabled")
+    scope, data = transfer.load(transfer.dump(state, "settings"))
+    assert scope == "settings"
+    assert data["settings"]["store_catalog_enabled"] is False

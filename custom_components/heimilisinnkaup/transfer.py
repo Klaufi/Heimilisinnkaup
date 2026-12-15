@@ -146,6 +146,9 @@ def load(text):
         raise ValueError("Invalid backup sections")
     if any(not isinstance(section, dict) for section in data.values()):
         raise ValueError("Invalid backup section contents")
+    # Older version-1 exports predate the opt-in catalog.
+    if "settings" in data:
+        data["settings"].setdefault("store_catalog_enabled", False)
     return scope, data
 
 

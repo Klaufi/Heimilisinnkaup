@@ -261,6 +261,7 @@ function rulesPanel(card, panel) {
     ["notifications_enabled", "notificationsEnabled", false],
     ["session_auto_close", "sessionAutoClose", true],
     ["hints_enabled", "hintsEnabled", true],
+    ["store_catalog_enabled", "storeCatalogEnabled", false],
   ].map(([key, text, fallback]) => [key, text, checkbox(settings[key] ?? fallback)]);
   const numbers = [
     ["dwell_seconds", "dwell", 60, 1, 3600],
@@ -281,6 +282,7 @@ function rulesPanel(card, panel) {
     block("notificationsEnabled", [check(0), node("div", { className: "columns" }, number(0), number(1)), label(t("dashboardPath"), path)]),
     block("active", [check(1), node("div", { className: "columns" }, number(2), number(3))]),
     block("history", [check(2), node("div", { className: "columns" }, number(4), number(5), number(6))]),
+    block("automationIntegration", [check(3), node("p", { className: "small-text" }, t("storeCatalogHelp"))]),
   ], () => ({
     ...Object.fromEntries(booleans.map(([key, , field]) => [key, field.checked])),
     ...Object.fromEntries(numbers.map(([key, , field]) => [key, Number(field.value) / (key === "hint_fraction" ? 100 : 1)])),

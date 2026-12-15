@@ -109,7 +109,7 @@ async def test_persistence_and_sensor_across_entry_reload(hass, hass_ws_client):
     await hass.async_block_till_done()
     assert hass.states.get("sensor.heimilisvorur").state == "1"
     saved = await hass.async_add_executor_job(read_store, hass)
-    assert (saved["version"], saved["minor_version"]) == (1, 2)
+    assert (saved["version"], saved["minor_version"]) == (1, 3)
     assert saved["data"]["revision"] > initial["revision"]
     products = saved["data"]["products"]
     assert len(products) == 1
@@ -180,7 +180,7 @@ async def test_store_migrates_previous_minor_schema(hass):
     await hass.async_add_executor_job(write_previous_schema)
     await configure(hass)
     saved = await hass.async_add_executor_job(read_store, hass)
-    assert (saved["version"], saved["minor_version"]) == (1, 2)
+    assert (saved["version"], saved["minor_version"]) == (1, 3)
     assert saved["data"]["revision"] == 8
     assert saved["data"]["settings"]["language"] == "is"
     assert saved["data"]["settings"]["notifications_enabled"] is False
@@ -458,3 +458,72 @@ async def test_remove_and_readd_preserves_household_and_admin_panel_access(hass,
     assert snapshot["settings"]["language"] == "en"
     (previous_item,) = snapshot["products"].values()
     assert previous_item["name"] == "Milk"
+
+
+async def test_optional_store_catalog_entity(hass, monkeypatch):
+    from datetime import datetime, timezone
+    from custom_components.heimilisinnkaup.stores import new_store
+
+    entry = await configure(hass)
+    registry = er.async_get(hass)
+    eid = registry.async_get_entity_id("sensor", DOMAIN, "heimilisinnkaup_store_catalog")
+    assert eid == "sensor.heimilisinnkaup_verslanir"
+    assert registry.async_get(eid).disabled_by is None
+    assert hass.states.get(eid).state == STATE_UNAVAILABLE
+    assert "stores" not in hass.states.get(eid).attributes
+
+    runtime = entry.runtime_data
+    monkeypatch.setattr(runtime, "now", lambda: datetime(2026, 12, 7, 12, tzinfo=timezone.utc))
+    await runtime.transact(lambda state: runtime._save_settings(state, {"store_catalog_enabled": True}))
+    assert hass.states.get(eid).state == "0"
+
+    def add(state):
+        state["stores"]["market"] = new_store({
+            "name": "Test market", "zone": "zone.test_market",
+            "hours": {"mon": [["10:00", "20:00"]]},
+        }, store_id="market")
+
+    await runtime.transact(add)
+    state = hass.states.get(eid)
+    assert state.state == "1"
+    assert state.attributes["schema_version"] == 1
+    assert state.attributes["stores"][0]["is_open"] is True
+    assert state.attributes["stores"][0]["zone"] == "zone.test_market"
+    assert hass.states.get("sensor.heimilisvorur").state == "0"
+    await runtime.transact(lambda state: runtime._save_settings(state, {"store_catalog_enabled": False}))
+    assert hass.states.get(eid).state == STATE_UNAVAILABLE
+    assert "stores" not in hass.states.get(eid).attributes
+    await runtime.transact(lambda state: runtime._save_settings(state, {"store_catalog_enabled": True}))
+    assert hass.states.get(eid).state == "1"
+
+    def disable(state):
+        state["stores"]["market"]["enabled"] = False
+
+    await runtime.transact(disable)
+    assert hass.states.get(eid).state == "0"
+    assert hass.states.get(eid).attributes["stores"] == []
+    assert await hass.config_entries.async_unload(entry.entry_id)
+    await hass.async_block_till_done()
+    assert hass.states.get(eid) is None or hass.states.get(eid).state == STATE_UNAVAILABLE
+
+
+async def test_store_catalog_migrates_beta4_settings(hass):
+    from custom_components.heimilisinnkaup.storage import empty_state
+
+    def write_previous_schema():
+        path = store_path(hass)
+        path.parent.mkdir(exist_ok=True)
+        state = empty_state()
+        state["settings"].pop("store_catalog_enabled")
+        state["settings"]["language"] = "is"
+        state["revision"] = 12
+        path.write_text(json.dumps({
+            "key": STORE_KEY, "version": 1, "minor_version": 2, "data": state,
+        }), encoding="utf-8")
+
+    await hass.async_add_executor_job(write_previous_schema)
+    entry = await configure(hass)
+    assert entry.runtime_data.state["revision"] == 12
+    assert entry.runtime_data.state["settings"]["language"] == "is"
+    assert entry.runtime_data.state["settings"]["store_catalog_enabled"] is False
+    assert hass.states.get("sensor.heimilisinnkaup_verslanir").state == STATE_UNAVAILABLE

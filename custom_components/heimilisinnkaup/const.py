@@ -1,7 +1,7 @@
 """Integration constants and defaults."""
 
 DOMAIN = "heimilisinnkaup"
-VERSION = "0.1.0-beta.4"
+VERSION = "0.1.0-beta.5"
 STORE_KEY = f"{DOMAIN}.household"
 RESOURCE_PATH = f"/{DOMAIN}/frontend"
 RESOURCE_URL = f"{RESOURCE_PATH}/heimilisinnkaup-card.js?v={VERSION}"
@@ -11,6 +11,7 @@ DEFAULT_SETTINGS = {
     "language": "ha",
     "onboarded": False,
     "notifications_enabled": False,
+    "store_catalog_enabled": False,
     "dwell_seconds": 60,
     "cooldown_minutes": 30,
     "dashboard_path": "/lovelace",

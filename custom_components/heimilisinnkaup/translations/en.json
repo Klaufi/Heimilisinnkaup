@@ -21,7 +21,11 @@
         "title": "Language and household settings",
         "description": "Use the settings button on the Heimilisinnkaup dashboard card to manage products, stores, household members, notifications and backups.",
         "data": {
-          "language": "Language"
+          "language": "Language",
+          "store_catalog_enabled": "Expose store catalog for automations"
+        },
+        "data_description": {
+          "store_catalog_enabled": "Makes store names, Zone links and weekly hours visible to users with sensor read access. No personal data."
         }
       }
     },
@@ -45,6 +49,9 @@
     "sensor": {
       "pending_products": {
         "name": "Pending products"
+      },
+      "store_catalog": {
+        "name": "Store catalog for automations"
       }
     }
   },

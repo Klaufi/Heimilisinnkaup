@@ -10,7 +10,7 @@ from .const import DEFAULT_SETTINGS, STORE_KEY
 from .settings import validate_settings
 
 SCHEMA_VERSION = 1
-SCHEMA_MINOR_VERSION = 2
+SCHEMA_MINOR_VERSION = 3
 _BUCKETS = (
     "products", "categories", "stores", "members", "sessions", "visits",
     "batches", "legacy_migrations",
@@ -55,7 +55,7 @@ class HouseholdStore(Store):
         self._household_hass = hass
 
     async def _async_migrate_func(self, old_major_version, old_minor_version, old_data):
-        if (old_major_version, old_minor_version) != (1, 1):
+        if old_major_version != 1 or old_minor_version not in (1, 2):
             raise ValueError("Unsupported household storage version")
         if not isinstance(old_data, dict) or not isinstance(old_data.get("settings", {}), dict):
             raise ValueError("Invalid previous household storage")
