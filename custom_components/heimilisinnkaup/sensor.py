@@ -48,7 +48,6 @@ class StoreCatalog(SensorEntity):
     _attr_unique_id = f"{DOMAIN}_store_catalog"
     _attr_icon = "mdi:store-marker-outline"
     _attr_should_poll = False
-    _attr_entity_registry_enabled_default = False
     _unrecorded_attributes = frozenset({"stores"})
 
     def __init__(self, runtime):
@@ -58,11 +57,16 @@ class StoreCatalog(SensorEntity):
 
     @callback
     def _refresh(self, _now=None):
-        rows = automation_catalog(self._runtime.state["stores"], self._runtime.now())
-        attrs = {"schema_version": 1, "stores": rows}
-        if getattr(self, "_attr_extra_state_attributes", None) == attrs:
+        enabled = self._runtime.state["settings"]["store_catalog_enabled"]
+        rows = automation_catalog(self._runtime.state["stores"], self._runtime.now()) if enabled else []
+        attrs = {"schema_version": 1, "stores": rows} if enabled else {}
+        if (
+            getattr(self, "_attr_available", None) == enabled
+            and getattr(self, "_attr_extra_state_attributes", None) == attrs
+        ):
             return
-        self._attr_native_value = len(rows)
+        self._attr_available = enabled
+        self._attr_native_value = len(rows) if enabled else None
         self._attr_extra_state_attributes = attrs
         if self.hass is not None:
             self.async_write_ha_state()

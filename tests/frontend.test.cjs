@@ -252,6 +252,15 @@ test("Icelandic admin panel, directory preview and creation, device confirmation
   await panel.getByRole("button", { name: "Vista", exact: true }).click();
   await panel.locator(".admin-row").getByText("Test member", { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => window.fixture.calls.find(({ action }) => action === "member_save").data.recipients[0].confirmed), true);
+  await panel.getByRole("button", { name: "Tilkynningar og innkaup", exact: true }).click();
+  const catalogToggle = panel.getByRole("checkbox", { name: "Birta verslanaskrá fyrir sjálfvirkni" });
+  assert.equal(await catalogToggle.isChecked(), false);
+  await catalogToggle.check();
+  await panel.getByRole("button", { name: "Vista", exact: true }).click();
+  await page.waitForFunction(() => window.fixture.state.settings.store_catalog_enabled === true);
+  await catalogToggle.uncheck();
+  await panel.getByRole("button", { name: "Vista", exact: true }).click();
+  await page.waitForFunction(() => window.fixture.state.settings.store_catalog_enabled === false);
   await panel.getByRole("button", { name: "Gagnaflutningur", exact: true }).click();
   await panel.getByLabel("YAML-gögn").fill("kind: example");
   await panel.getByRole("button", { name: "Forskoða", exact: true }).first().click();

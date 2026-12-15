@@ -57,6 +57,9 @@ class HouseholdOptionsFlow(config_entries.OptionsFlow):
             data_schema=probatio.Schema({
                 probatio.Required("language", default=runtime.state["settings"]["language"]):
                     _language_selector(),
+                probatio.Required(
+                    "store_catalog_enabled", default=runtime.state["settings"]["store_catalog_enabled"],
+                ): selector.BooleanSelector(),
             }),
             errors=errors,
         )

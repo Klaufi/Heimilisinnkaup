@@ -21,7 +21,11 @@
         "title": "Tungumál og heimilisstillingar",
         "description": "Notaðu stillingahnappinn á Heimilisinnkaupakortinu til að stýra vörum, verslunum, heimilismeðlimum, tilkynningum og afritum.",
         "data": {
-          "language": "Tungumál"
+          "language": "Tungumál",
+          "store_catalog_enabled": "Birta verslanaskrá fyrir sjálfvirkni"
+        },
+        "data_description": {
+          "store_catalog_enabled": "Birtir verslanir, Zone-tengingar og vikulega opnun notendum með lesheimild á skynjarann. Engin persónugögn."
         }
       }
     },

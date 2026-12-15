@@ -16,9 +16,12 @@ Viðbótin styður íslensku og ensku, staðsetningartilkynningar og útlit innb
 
 ## Verslanaskrá fyrir sjálfvirkni (valfrjálst)
 
-Virkja má skynjarann **Verslanaskrá fyrir sjálfvirkni** (Store catalog for automations)
-í Settings → Devices & services → Heimilisinnkaup → Entities. Hann er óvirkur í
-entity registry sjálfgefið. Sjálfgefið entity ID er `sensor.heimilisinnkaup_verslanir`;
+Virkja má **Birta verslanaskrá fyrir sjálfvirkni** í Heimilisinnkaup → Tilkynningar
+og innkaup → Samþætting við sjálfvirkni, eða Settings → Devices & services →
+Heimilisinnkaup → Configure. Vistaðu stillinguna. Sjálfgefið er slökkt;
+skynjarinn er þá ótiltækur og birtir engin verslunargögn. Breytingar virka
+án endurræsingar. Ef skynjarinn var handvirkt gerður óvirkur í entity registry
+þarf einnig að virkja hann þar. Sjálfgefið entity ID er `sensor.heimilisinnkaup_verslanir`;
 notaðu raunverulegt entity ID ef því hefur verið breytt.
 
 Staða er fjöldi virkra, óafskráðra verslana með tengt Zone. Attribute
